@@ -1,0 +1,4 @@
+Embedding Model,Model Name,Chunking Strategy,Number of Chunks,Embedding Dimensions,Model Loading Time (s),Document Embedding Time (s),Document Embedding Memory (MB),Question Embedding Time (s),Question Embedding Memory (MB)
+BGE,BAAI/bge-small-en-v1.5,Fixed-size,382,384,26.5554,2.4667,0.56,1.054,0.0308
+BGE,BAAI/bge-small-en-v1.5,Recursive,436,384,26.5554,2.35,0.64,1.054,0.0308
+BGE,BAAI/bge-small-en-v1.5,Semantic (Hybrid),475,384,26.5554,2.3233,0.7,1.054,0.0308

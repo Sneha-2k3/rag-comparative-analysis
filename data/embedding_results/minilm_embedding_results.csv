@@ -1,0 +1,4 @@
+Embedding Model,Model Name,Chunking Strategy,Number of Chunks,Embedding Dimensions,Model Loading Time (s),Document Embedding Time (s),Document Embedding Memory (MB),Question Embedding Time (s),Question Embedding Memory (MB)
+MiniLM,sentence-transformers/all-MiniLM-L6-v2,Fixed-size,382,384,6.136,2.9526,0.56,0.0416,0.0308
+MiniLM,sentence-transformers/all-MiniLM-L6-v2,Recursive,436,384,6.136,0.955,0.64,0.0416,0.0308
+MiniLM,sentence-transformers/all-MiniLM-L6-v2,Semantic (Hybrid),475,384,6.136,1.9711,0.7,0.0416,0.0308

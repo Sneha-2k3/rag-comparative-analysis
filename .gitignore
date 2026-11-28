@@ -1,0 +1,71 @@
+# ==============================
+# Python environment
+# ==============================
+venv/
+.venv/
+env/
+
+# ==============================
+# Python cache
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# Generated data and source documents
+# ==============================
+data/raw/
+data/processed/
+data/chroma_db/
+notebooks/data/processed/
+
+# ==============================
+# Generated embeddings and model files
+# ==============================
+*.npy
+*.pt
+*.pth
+*.bin
+*.safetensors
+models/
+
+# ==============================
+# Generated chunk content
+# ==============================
+data/chunking_results/chunking_results.json
+
+# Retrieval JSON may contain extracted source text
+data/retrieval_results/*.json
+
+# Graded judgments contain retrieved chunk text
+data/retrieval_results/relevance_judgments.csv
+
+# ==============================
+# OS / editor files
+# ==============================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

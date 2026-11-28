@@ -1,0 +1,1513 @@
+Retrieval Method,Experiment,Chunking Strategy,Embedding Model,Question ID,Question,Rank,Chunk Index,Expected Pages,Retrieved Pages,Relevance
+Dense,fixed_minilm,Fixed,minilm,Q001,What is Object Oriented Programming?,1,24,{7},7,1
+Dense,fixed_minilm,Fixed,minilm,Q001,What is Object Oriented Programming?,2,23,{7},7,1
+Dense,fixed_minilm,Fixed,minilm,Q001,What is Object Oriented Programming?,3,10,{7},3,0
+Dense,fixed_minilm,Fixed,minilm,Q002,What is an object in Java?,1,2,{7},2,0
+Dense,fixed_minilm,Fixed,minilm,Q002,What is an object in Java?,2,25,{7},"7,8",1
+Dense,fixed_minilm,Fixed,minilm,Q002,What is an object in Java?,3,1,{7},"1,2",0
+Dense,fixed_minilm,Fixed,minilm,Q003,What is a class?,1,25,{7},"7,8",1
+Dense,fixed_minilm,Fixed,minilm,Q003,What is a class?,2,46,{7},16,0
+Dense,fixed_minilm,Fixed,minilm,Q003,What is a class?,3,5,{7},2,0
+Dense,fixed_minilm,Fixed,minilm,Q004,What is inheritance in Java?,1,125,{7},43,0
+Dense,fixed_minilm,Fixed,minilm,Q004,What is inheritance in Java?,2,128,{7},"44,45",0
+Dense,fixed_minilm,Fixed,minilm,Q004,What is inheritance in Java?,3,127,{7},"43,44",0
+Dense,fixed_minilm,Fixed,minilm,Q005,What is polymorphism?,1,26,{8},8,1
+Dense,fixed_minilm,Fixed,minilm,Q005,What is polymorphism?,2,25,{8},"7,8",1
+Dense,fixed_minilm,Fixed,minilm,Q005,What is polymorphism?,3,5,{8},2,0
+Dense,fixed_minilm,Fixed,minilm,Q006,What is abstraction in Java?,1,27,{8},8,1
+Dense,fixed_minilm,Fixed,minilm,Q006,What is abstraction in Java?,2,143,{8},"49,50",0
+Dense,fixed_minilm,Fixed,minilm,Q006,What is abstraction in Java?,3,3,{8},2,0
+Dense,fixed_minilm,Fixed,minilm,Q007,What is encapsulation?,1,27,{8},8,1
+Dense,fixed_minilm,Fixed,minilm,Q007,What is encapsulation?,2,28,{8},8,1
+Dense,fixed_minilm,Fixed,minilm,Q007,What is encapsulation?,3,5,{8},2,0
+Dense,fixed_minilm,Fixed,minilm,Q008,What are the benefits of inheritance?,1,28,"{8, 9}",8,1
+Dense,fixed_minilm,Fixed,minilm,Q008,What are the benefits of inheritance?,2,29,"{8, 9}","8,9",1
+Dense,fixed_minilm,Fixed,minilm,Q008,What are the benefits of inheritance?,3,127,"{8, 9}","43,44",0
+Dense,fixed_minilm,Fixed,minilm,Q009,How did Java originate?,1,32,{10},10,1
+Dense,fixed_minilm,Fixed,minilm,Q009,How did Java originate?,2,31,{10},10,1
+Dense,fixed_minilm,Fixed,minilm,Q009,How did Java originate?,3,33,{10},10,1
+Dense,fixed_minilm,Fixed,minilm,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+Dense,fixed_minilm,Fixed,minilm,Q010,What are the three types of Java comments?,2,36,"{11, 12, 13}","11,12",1
+Dense,fixed_minilm,Fixed,minilm,Q010,What are the three types of Java comments?,3,37,"{11, 12, 13}","12,13",1
+Dense,fixed_minilm,Fixed,minilm,Q011,What are the two categories of Java data types?,1,3,{14},2,0
+Dense,fixed_minilm,Fixed,minilm,Q011,What are the two categories of Java data types?,2,2,{14},2,0
+Dense,fixed_minilm,Fixed,minilm,Q011,What are the two categories of Java data types?,3,40,{14},14,1
+Dense,fixed_minilm,Fixed,minilm,Q012,What are the three types of variables in Java?,1,41,{15},"14,15",1
+Dense,fixed_minilm,Fixed,minilm,Q012,What are the three types of variables in Java?,2,42,{15},15,1
+Dense,fixed_minilm,Fixed,minilm,Q012,What are the three types of variables in Java?,3,90,{15},30,0
+Dense,fixed_minilm,Fixed,minilm,Q013,What is the difference between scope and lifetime of a variable?,1,49,{16},16,1
+Dense,fixed_minilm,Fixed,minilm,Q013,What is the difference between scope and lifetime of a variable?,2,45,{16},16,1
+Dense,fixed_minilm,Fixed,minilm,Q013,What is the difference between scope and lifetime of a variable?,3,44,{16},"15,16",1
+Dense,fixed_minilm,Fixed,minilm,Q014,What are the different types of operators in Java?,1,51,{17},"17,18",1
+Dense,fixed_minilm,Fixed,minilm,Q014,What are the different types of operators in Java?,2,50,{17},"16,17,18",1
+Dense,fixed_minilm,Fixed,minilm,Q014,What are the different types of operators in Java?,3,3,{17},2,0
+Dense,fixed_minilm,Fixed,minilm,Q015,What is the difference between widening and narrowing type conversion?,1,53,{18},18,1
+Dense,fixed_minilm,Fixed,minilm,Q015,What is the difference between widening and narrowing type conversion?,2,54,{18},"18,19",1
+Dense,fixed_minilm,Fixed,minilm,Q015,What is the difference between widening and narrowing type conversion?,3,52,{18},18,1
+Dense,fixed_minilm,Fixed,minilm,Q016,What is an enum in Java?,1,56,{19},19,1
+Dense,fixed_minilm,Fixed,minilm,Q016,What is an enum in Java?,2,55,{19},"18,19",1
+Dense,fixed_minilm,Fixed,minilm,Q016,What is an enum in Java?,3,50,{19},"16,17,18",0
+Dense,fixed_minilm,Fixed,minilm,Q017,What is an array in Java?,1,71,"{21, 22}",23,0
+Dense,fixed_minilm,Fixed,minilm,Q017,What is an array in Java?,2,70,"{21, 22}","22,23",1
+Dense,fixed_minilm,Fixed,minilm,Q017,What is an array in Java?,3,73,"{21, 22}",24,0
+Dense,fixed_minilm,Fixed,minilm,Q018,What is a constructor in Java?,1,107,{25},36,0
+Dense,fixed_minilm,Fixed,minilm,Q018,What is a constructor in Java?,2,75,{25},"24,25",1
+Dense,fixed_minilm,Fixed,minilm,Q018,What is a constructor in Java?,3,76,{25},25,1
+Dense,fixed_minilm,Fixed,minilm,Q019,What is the purpose of the static keyword in Java?,1,90,{30},30,1
+Dense,fixed_minilm,Fixed,minilm,Q019,What is the purpose of the static keyword in Java?,2,93,{30},31,0
+Dense,fixed_minilm,Fixed,minilm,Q019,What is the purpose of the static keyword in Java?,3,89,{30},"29,30",1
+Dense,fixed_minilm,Fixed,minilm,Q020,What is a custom exception in Java?,1,172,{60},"59,60",1
+Dense,fixed_minilm,Fixed,minilm,Q020,What is a custom exception in Java?,2,155,{60},54,0
+Dense,fixed_minilm,Fixed,minilm,Q020,What is a custom exception in Java?,3,173,{60},60,1
+Dense,fixed_minilm,Fixed,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,1,381,{115},115,1
+Dense,fixed_minilm,Fixed,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,2,349,{115},"106,107",0
+Dense,fixed_minilm,Fixed,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,3,348,{115},106,0
+Dense,fixed_mpnet,Fixed,mpnet,Q001,What is Object Oriented Programming?,1,24,{7},7,1
+Dense,fixed_mpnet,Fixed,mpnet,Q001,What is Object Oriented Programming?,2,23,{7},7,1
+Dense,fixed_mpnet,Fixed,mpnet,Q001,What is Object Oriented Programming?,3,2,{7},2,0
+Dense,fixed_mpnet,Fixed,mpnet,Q002,What is an object in Java?,1,24,{7},7,1
+Dense,fixed_mpnet,Fixed,mpnet,Q002,What is an object in Java?,2,2,{7},2,0
+Dense,fixed_mpnet,Fixed,mpnet,Q002,What is an object in Java?,3,25,{7},"7,8",1
+Dense,fixed_mpnet,Fixed,mpnet,Q003,What is a class?,1,5,{7},2,0
+Dense,fixed_mpnet,Fixed,mpnet,Q003,What is a class?,2,151,{7},52,0
+Dense,fixed_mpnet,Fixed,mpnet,Q003,What is a class?,3,16,{7},5,0
+Dense,fixed_mpnet,Fixed,mpnet,Q004,What is inheritance in Java?,1,125,{7},43,0
+Dense,fixed_mpnet,Fixed,mpnet,Q004,What is inheritance in Java?,2,137,{7},"47,48",0
+Dense,fixed_mpnet,Fixed,mpnet,Q004,What is inheritance in Java?,3,2,{7},2,0
+Dense,fixed_mpnet,Fixed,mpnet,Q005,What is polymorphism?,1,26,{8},8,1
+Dense,fixed_mpnet,Fixed,mpnet,Q005,What is polymorphism?,2,25,{8},"7,8",1
+Dense,fixed_mpnet,Fixed,mpnet,Q005,What is polymorphism?,3,5,{8},2,0
+Dense,fixed_mpnet,Fixed,mpnet,Q006,What is abstraction in Java?,1,27,{8},8,1
+Dense,fixed_mpnet,Fixed,mpnet,Q006,What is abstraction in Java?,2,2,{8},2,0
+Dense,fixed_mpnet,Fixed,mpnet,Q006,What is abstraction in Java?,3,26,{8},8,1
+Dense,fixed_mpnet,Fixed,mpnet,Q007,What is encapsulation?,1,27,{8},8,1
+Dense,fixed_mpnet,Fixed,mpnet,Q007,What is encapsulation?,2,28,{8},8,1
+Dense,fixed_mpnet,Fixed,mpnet,Q007,What is encapsulation?,3,26,{8},8,1
+Dense,fixed_mpnet,Fixed,mpnet,Q008,What are the benefits of inheritance?,1,127,"{8, 9}","43,44",0
+Dense,fixed_mpnet,Fixed,mpnet,Q008,What are the benefits of inheritance?,2,129,"{8, 9}","44,45",0
+Dense,fixed_mpnet,Fixed,mpnet,Q008,What are the benefits of inheritance?,3,125,"{8, 9}",43,0
+Dense,fixed_mpnet,Fixed,mpnet,Q009,How did Java originate?,1,32,{10},10,1
+Dense,fixed_mpnet,Fixed,mpnet,Q009,How did Java originate?,2,31,{10},10,1
+Dense,fixed_mpnet,Fixed,mpnet,Q009,How did Java originate?,3,30,{10},"8,9,10",1
+Dense,fixed_mpnet,Fixed,mpnet,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+Dense,fixed_mpnet,Fixed,mpnet,Q010,What are the three types of Java comments?,2,36,"{11, 12, 13}","11,12",1
+Dense,fixed_mpnet,Fixed,mpnet,Q010,What are the three types of Java comments?,3,37,"{11, 12, 13}","12,13",1
+Dense,fixed_mpnet,Fixed,mpnet,Q011,What are the two categories of Java data types?,1,40,{14},14,1
+Dense,fixed_mpnet,Fixed,mpnet,Q011,What are the two categories of Java data types?,2,2,{14},2,0
+Dense,fixed_mpnet,Fixed,mpnet,Q011,What are the two categories of Java data types?,3,25,{14},"7,8",0
+Dense,fixed_mpnet,Fixed,mpnet,Q012,What are the three types of variables in Java?,1,42,{15},15,1
+Dense,fixed_mpnet,Fixed,mpnet,Q012,What are the three types of variables in Java?,2,46,{15},16,0
+Dense,fixed_mpnet,Fixed,mpnet,Q012,What are the three types of variables in Java?,3,40,{15},14,0
+Dense,fixed_mpnet,Fixed,mpnet,Q013,What is the difference between scope and lifetime of a variable?,1,49,{16},16,1
+Dense,fixed_mpnet,Fixed,mpnet,Q013,What is the difference between scope and lifetime of a variable?,2,45,{16},16,1
+Dense,fixed_mpnet,Fixed,mpnet,Q013,What is the difference between scope and lifetime of a variable?,3,48,{16},16,1
+Dense,fixed_mpnet,Fixed,mpnet,Q014,What are the different types of operators in Java?,1,51,{17},"17,18",1
+Dense,fixed_mpnet,Fixed,mpnet,Q014,What are the different types of operators in Java?,2,50,{17},"16,17,18",1
+Dense,fixed_mpnet,Fixed,mpnet,Q014,What are the different types of operators in Java?,3,14,{17},4,0
+Dense,fixed_mpnet,Fixed,mpnet,Q015,What is the difference between widening and narrowing type conversion?,1,53,{18},18,1
+Dense,fixed_mpnet,Fixed,mpnet,Q015,What is the difference between widening and narrowing type conversion?,2,54,{18},"18,19",1
+Dense,fixed_mpnet,Fixed,mpnet,Q015,What is the difference between widening and narrowing type conversion?,3,40,{18},14,0
+Dense,fixed_mpnet,Fixed,mpnet,Q016,What is an enum in Java?,1,56,{19},19,1
+Dense,fixed_mpnet,Fixed,mpnet,Q016,What is an enum in Java?,2,55,{19},"18,19",1
+Dense,fixed_mpnet,Fixed,mpnet,Q016,What is an enum in Java?,3,54,{19},"18,19",1
+Dense,fixed_mpnet,Fixed,mpnet,Q017,What is an array in Java?,1,71,"{21, 22}",23,0
+Dense,fixed_mpnet,Fixed,mpnet,Q017,What is an array in Java?,2,65,"{21, 22}",21,1
+Dense,fixed_mpnet,Fixed,mpnet,Q017,What is an array in Java?,3,70,"{21, 22}","22,23",1
+Dense,fixed_mpnet,Fixed,mpnet,Q018,What is a constructor in Java?,1,107,{25},36,0
+Dense,fixed_mpnet,Fixed,mpnet,Q018,What is a constructor in Java?,2,75,{25},"24,25",1
+Dense,fixed_mpnet,Fixed,mpnet,Q018,What is a constructor in Java?,3,77,{25},"25,26",1
+Dense,fixed_mpnet,Fixed,mpnet,Q019,What is the purpose of the static keyword in Java?,1,90,{30},30,1
+Dense,fixed_mpnet,Fixed,mpnet,Q019,What is the purpose of the static keyword in Java?,2,91,{30},30,1
+Dense,fixed_mpnet,Fixed,mpnet,Q019,What is the purpose of the static keyword in Java?,3,42,{30},15,0
+Dense,fixed_mpnet,Fixed,mpnet,Q020,What is a custom exception in Java?,1,172,{60},"59,60",1
+Dense,fixed_mpnet,Fixed,mpnet,Q020,What is a custom exception in Java?,2,170,{60},59,0
+Dense,fixed_mpnet,Fixed,mpnet,Q020,What is a custom exception in Java?,3,155,{60},54,0
+Dense,fixed_mpnet,Fixed,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,1,352,{115},"107,108",0
+Dense,fixed_mpnet,Fixed,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,2,381,{115},115,1
+Dense,fixed_mpnet,Fixed,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,3,348,{115},106,0
+Dense,fixed_bge,Fixed,bge,Q001,What is Object Oriented Programming?,1,24,{7},7,1
+Dense,fixed_bge,Fixed,bge,Q001,What is Object Oriented Programming?,2,23,{7},7,1
+Dense,fixed_bge,Fixed,bge,Q001,What is Object Oriented Programming?,3,2,{7},2,0
+Dense,fixed_bge,Fixed,bge,Q002,What is an object in Java?,1,24,{7},7,1
+Dense,fixed_bge,Fixed,bge,Q002,What is an object in Java?,2,135,{7},47,0
+Dense,fixed_bge,Fixed,bge,Q002,What is an object in Java?,3,25,{7},"7,8",1
+Dense,fixed_bge,Fixed,bge,Q003,What is a class?,1,25,{7},"7,8",1
+Dense,fixed_bge,Fixed,bge,Q003,What is a class?,2,135,{7},47,0
+Dense,fixed_bge,Fixed,bge,Q003,What is a class?,3,148,{7},51,0
+Dense,fixed_bge,Fixed,bge,Q004,What is inheritance in Java?,1,125,{7},43,0
+Dense,fixed_bge,Fixed,bge,Q004,What is inheritance in Java?,2,25,{7},"7,8",1
+Dense,fixed_bge,Fixed,bge,Q004,What is inheritance in Java?,3,124,{7},"42,43",0
+Dense,fixed_bge,Fixed,bge,Q005,What is polymorphism?,1,26,{8},8,1
+Dense,fixed_bge,Fixed,bge,Q005,What is polymorphism?,2,25,{8},"7,8",1
+Dense,fixed_bge,Fixed,bge,Q005,What is polymorphism?,3,5,{8},2,0
+Dense,fixed_bge,Fixed,bge,Q006,What is abstraction in Java?,1,142,{8},49,0
+Dense,fixed_bge,Fixed,bge,Q006,What is abstraction in Java?,2,27,{8},8,1
+Dense,fixed_bge,Fixed,bge,Q006,What is abstraction in Java?,3,26,{8},8,1
+Dense,fixed_bge,Fixed,bge,Q007,What is encapsulation?,1,27,{8},8,1
+Dense,fixed_bge,Fixed,bge,Q007,What is encapsulation?,2,28,{8},8,1
+Dense,fixed_bge,Fixed,bge,Q007,What is encapsulation?,3,13,{8},4,0
+Dense,fixed_bge,Fixed,bge,Q008,What are the benefits of inheritance?,1,28,"{8, 9}",8,1
+Dense,fixed_bge,Fixed,bge,Q008,What are the benefits of inheritance?,2,13,"{8, 9}",4,0
+Dense,fixed_bge,Fixed,bge,Q008,What are the benefits of inheritance?,3,125,"{8, 9}",43,0
+Dense,fixed_bge,Fixed,bge,Q009,How did Java originate?,1,32,{10},10,1
+Dense,fixed_bge,Fixed,bge,Q009,How did Java originate?,2,30,{10},"8,9,10",1
+Dense,fixed_bge,Fixed,bge,Q009,How did Java originate?,3,31,{10},10,1
+Dense,fixed_bge,Fixed,bge,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+Dense,fixed_bge,Fixed,bge,Q010,What are the three types of Java comments?,2,36,"{11, 12, 13}","11,12",1
+Dense,fixed_bge,Fixed,bge,Q010,What are the three types of Java comments?,3,37,"{11, 12, 13}","12,13",1
+Dense,fixed_bge,Fixed,bge,Q011,What are the two categories of Java data types?,1,40,{14},14,1
+Dense,fixed_bge,Fixed,bge,Q011,What are the two categories of Java data types?,2,41,{14},"14,15",1
+Dense,fixed_bge,Fixed,bge,Q011,What are the two categories of Java data types?,3,3,{14},2,0
+Dense,fixed_bge,Fixed,bge,Q012,What are the three types of variables in Java?,1,41,{15},"14,15",1
+Dense,fixed_bge,Fixed,bge,Q012,What are the three types of variables in Java?,2,42,{15},15,1
+Dense,fixed_bge,Fixed,bge,Q012,What are the three types of variables in Java?,3,46,{15},16,0
+Dense,fixed_bge,Fixed,bge,Q013,What is the difference between scope and lifetime of a variable?,1,44,{16},"15,16",1
+Dense,fixed_bge,Fixed,bge,Q013,What is the difference between scope and lifetime of a variable?,2,49,{16},16,1
+Dense,fixed_bge,Fixed,bge,Q013,What is the difference between scope and lifetime of a variable?,3,45,{16},16,1
+Dense,fixed_bge,Fixed,bge,Q014,What are the different types of operators in Java?,1,50,{17},"16,17,18",1
+Dense,fixed_bge,Fixed,bge,Q014,What are the different types of operators in Java?,2,51,{17},"17,18",1
+Dense,fixed_bge,Fixed,bge,Q014,What are the different types of operators in Java?,3,52,{17},18,0
+Dense,fixed_bge,Fixed,bge,Q015,What is the difference between widening and narrowing type conversion?,1,53,{18},18,1
+Dense,fixed_bge,Fixed,bge,Q015,What is the difference between widening and narrowing type conversion?,2,52,{18},18,1
+Dense,fixed_bge,Fixed,bge,Q015,What is the difference between widening and narrowing type conversion?,3,54,{18},"18,19",1
+Dense,fixed_bge,Fixed,bge,Q016,What is an enum in Java?,1,55,{19},"18,19",1
+Dense,fixed_bge,Fixed,bge,Q016,What is an enum in Java?,2,56,{19},19,1
+Dense,fixed_bge,Fixed,bge,Q016,What is an enum in Java?,3,14,{19},4,0
+Dense,fixed_bge,Fixed,bge,Q017,What is an array in Java?,1,71,"{21, 22}",23,0
+Dense,fixed_bge,Fixed,bge,Q017,What is an array in Java?,2,70,"{21, 22}","22,23",1
+Dense,fixed_bge,Fixed,bge,Q017,What is an array in Java?,3,65,"{21, 22}",21,1
+Dense,fixed_bge,Fixed,bge,Q018,What is a constructor in Java?,1,75,{25},"24,25",1
+Dense,fixed_bge,Fixed,bge,Q018,What is a constructor in Java?,2,107,{25},36,0
+Dense,fixed_bge,Fixed,bge,Q018,What is a constructor in Java?,3,79,{25},26,0
+Dense,fixed_bge,Fixed,bge,Q019,What is the purpose of the static keyword in Java?,1,90,{30},30,1
+Dense,fixed_bge,Fixed,bge,Q019,What is the purpose of the static keyword in Java?,2,93,{30},31,0
+Dense,fixed_bge,Fixed,bge,Q019,What is the purpose of the static keyword in Java?,3,92,{30},"30,31",1
+Dense,fixed_bge,Fixed,bge,Q020,What is a custom exception in Java?,1,172,{60},"59,60",1
+Dense,fixed_bge,Fixed,bge,Q020,What is a custom exception in Java?,2,173,{60},60,1
+Dense,fixed_bge,Fixed,bge,Q020,What is a custom exception in Java?,3,169,{60},59,0
+Dense,fixed_bge,Fixed,bge,Q021,What are the limitations of AWT and what features does Swing provide?,1,381,{115},115,1
+Dense,fixed_bge,Fixed,bge,Q021,What are the limitations of AWT and what features does Swing provide?,2,352,{115},"107,108",0
+Dense,fixed_bge,Fixed,bge,Q021,What are the limitations of AWT and what features does Swing provide?,3,348,{115},106,0
+Dense,recursive_minilm,Recursive,minilm,Q001,What is Object Oriented Programming?,1,26,{7},7,1
+Dense,recursive_minilm,Recursive,minilm,Q001,What is Object Oriented Programming?,2,25,{7},7,1
+Dense,recursive_minilm,Recursive,minilm,Q001,What is Object Oriented Programming?,3,12,{7},3,0
+Dense,recursive_minilm,Recursive,minilm,Q002,What is an object in Java?,1,28,{7},"7,8",1
+Dense,recursive_minilm,Recursive,minilm,Q002,What is an object in Java?,2,27,{7},7,1
+Dense,recursive_minilm,Recursive,minilm,Q002,What is an object in Java?,3,151,{7},"47,48",0
+Dense,recursive_minilm,Recursive,minilm,Q003,What is a class?,1,28,{7},"7,8",1
+Dense,recursive_minilm,Recursive,minilm,Q003,What is a class?,2,27,{7},7,1
+Dense,recursive_minilm,Recursive,minilm,Q003,What is a class?,3,5,{7},2,0
+Dense,recursive_minilm,Recursive,minilm,Q004,What is inheritance in Java?,1,28,{7},"7,8",1
+Dense,recursive_minilm,Recursive,minilm,Q004,What is inheritance in Java?,2,141,{7},44,0
+Dense,recursive_minilm,Recursive,minilm,Q004,What is inheritance in Java?,3,139,{7},43,0
+Dense,recursive_minilm,Recursive,minilm,Q005,What is polymorphism?,1,28,{8},"7,8",1
+Dense,recursive_minilm,Recursive,minilm,Q005,What is polymorphism?,2,29,{8},8,1
+Dense,recursive_minilm,Recursive,minilm,Q005,What is polymorphism?,3,27,{8},7,0
+Dense,recursive_minilm,Recursive,minilm,Q006,What is abstraction in Java?,1,29,{8},8,1
+Dense,recursive_minilm,Recursive,minilm,Q006,What is abstraction in Java?,2,158,{8},49,0
+Dense,recursive_minilm,Recursive,minilm,Q006,What is abstraction in Java?,3,30,{8},8,1
+Dense,recursive_minilm,Recursive,minilm,Q007,What is encapsulation?,1,30,{8},8,1
+Dense,recursive_minilm,Recursive,minilm,Q007,What is encapsulation?,2,29,{8},8,1
+Dense,recursive_minilm,Recursive,minilm,Q007,What is encapsulation?,3,27,{8},7,0
+Dense,recursive_minilm,Recursive,minilm,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+Dense,recursive_minilm,Recursive,minilm,Q008,What are the benefits of inheritance?,2,32,"{8, 9}","8,9",1
+Dense,recursive_minilm,Recursive,minilm,Q008,What are the benefits of inheritance?,3,140,"{8, 9}","43,44",0
+Dense,recursive_minilm,Recursive,minilm,Q009,How did Java originate?,1,34,{10},10,1
+Dense,recursive_minilm,Recursive,minilm,Q009,How did Java originate?,2,433,{10},115,0
+Dense,recursive_minilm,Recursive,minilm,Q009,How did Java originate?,3,435,{10},115,0
+Dense,recursive_minilm,Recursive,minilm,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+Dense,recursive_minilm,Recursive,minilm,Q010,What are the three types of Java comments?,2,39,"{11, 12, 13}","11,12",1
+Dense,recursive_minilm,Recursive,minilm,Q010,What are the three types of Java comments?,3,40,"{11, 12, 13}","12,13",1
+Dense,recursive_minilm,Recursive,minilm,Q011,What are the two categories of Java data types?,1,3,{14},2,0
+Dense,recursive_minilm,Recursive,minilm,Q011,What are the two categories of Java data types?,2,44,{14},"14,15",1
+Dense,recursive_minilm,Recursive,minilm,Q011,What are the two categories of Java data types?,3,2,{14},2,0
+Dense,recursive_minilm,Recursive,minilm,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+Dense,recursive_minilm,Recursive,minilm,Q012,What are the three types of variables in Java?,2,53,{15},"16,17",0
+Dense,recursive_minilm,Recursive,minilm,Q012,What are the three types of variables in Java?,3,149,{15},47,0
+Dense,recursive_minilm,Recursive,minilm,Q013,What is the difference between scope and lifetime of a variable?,1,48,{16},16,1
+Dense,recursive_minilm,Recursive,minilm,Q013,What is the difference between scope and lifetime of a variable?,2,50,{16},16,1
+Dense,recursive_minilm,Recursive,minilm,Q013,What is the difference between scope and lifetime of a variable?,3,52,{16},16,1
+Dense,recursive_minilm,Recursive,minilm,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+Dense,recursive_minilm,Recursive,minilm,Q014,What are the different types of operators in Java?,2,55,{17},"17,18",1
+Dense,recursive_minilm,Recursive,minilm,Q014,What are the different types of operators in Java?,3,56,{17},18,0
+Dense,recursive_minilm,Recursive,minilm,Q015,What is the difference between widening and narrowing type conversion?,1,57,{18},18,1
+Dense,recursive_minilm,Recursive,minilm,Q015,What is the difference between widening and narrowing type conversion?,2,58,{18},"18,19",1
+Dense,recursive_minilm,Recursive,minilm,Q015,What is the difference between widening and narrowing type conversion?,3,56,{18},18,1
+Dense,recursive_minilm,Recursive,minilm,Q016,What is an enum in Java?,1,59,{19},19,1
+Dense,recursive_minilm,Recursive,minilm,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+Dense,recursive_minilm,Recursive,minilm,Q016,What is an enum in Java?,3,4,{19},2,0
+Dense,recursive_minilm,Recursive,minilm,Q017,What is an array in Java?,1,129,"{21, 22}",40,0
+Dense,recursive_minilm,Recursive,minilm,Q017,What is an array in Java?,2,70,"{21, 22}",21,1
+Dense,recursive_minilm,Recursive,minilm,Q017,What is an array in Java?,3,77,"{21, 22}",23,0
+Dense,recursive_minilm,Recursive,minilm,Q018,What is a constructor in Java?,1,83,{25},25,1
+Dense,recursive_minilm,Recursive,minilm,Q018,What is a constructor in Java?,2,118,{25},36,0
+Dense,recursive_minilm,Recursive,minilm,Q018,What is a constructor in Java?,3,120,{25},37,0
+Dense,recursive_minilm,Recursive,minilm,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+Dense,recursive_minilm,Recursive,minilm,Q019,What is the purpose of the static keyword in Java?,2,100,{30},30,1
+Dense,recursive_minilm,Recursive,minilm,Q019,What is the purpose of the static keyword in Java?,3,103,{30},31,0
+Dense,recursive_minilm,Recursive,minilm,Q020,What is a custom exception in Java?,1,190,{60},60,1
+Dense,recursive_minilm,Recursive,minilm,Q020,What is a custom exception in Java?,2,172,{60},54,0
+Dense,recursive_minilm,Recursive,minilm,Q020,What is a custom exception in Java?,3,188,{60},59,0
+Dense,recursive_minilm,Recursive,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,1,434,{115},115,1
+Dense,recursive_minilm,Recursive,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,2,396,{115},"106,107",0
+Dense,recursive_minilm,Recursive,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,3,392,{115},106,0
+Dense,recursive_mpnet,Recursive,mpnet,Q001,What is Object Oriented Programming?,1,26,{7},7,1
+Dense,recursive_mpnet,Recursive,mpnet,Q001,What is Object Oriented Programming?,2,25,{7},7,1
+Dense,recursive_mpnet,Recursive,mpnet,Q001,What is Object Oriented Programming?,3,12,{7},3,0
+Dense,recursive_mpnet,Recursive,mpnet,Q002,What is an object in Java?,1,151,{7},"47,48",0
+Dense,recursive_mpnet,Recursive,mpnet,Q002,What is an object in Java?,2,28,{7},"7,8",1
+Dense,recursive_mpnet,Recursive,mpnet,Q002,What is an object in Java?,3,149,{7},47,0
+Dense,recursive_mpnet,Recursive,mpnet,Q003,What is a class?,1,28,{7},"7,8",1
+Dense,recursive_mpnet,Recursive,mpnet,Q003,What is a class?,2,166,{7},"51,52",0
+Dense,recursive_mpnet,Recursive,mpnet,Q003,What is a class?,3,18,{7},5,0
+Dense,recursive_mpnet,Recursive,mpnet,Q004,What is inheritance in Java?,1,141,{7},44,0
+Dense,recursive_mpnet,Recursive,mpnet,Q004,What is inheritance in Java?,2,139,{7},43,0
+Dense,recursive_mpnet,Recursive,mpnet,Q004,What is inheritance in Java?,3,28,{7},"7,8",1
+Dense,recursive_mpnet,Recursive,mpnet,Q005,What is polymorphism?,1,28,{8},"7,8",1
+Dense,recursive_mpnet,Recursive,mpnet,Q005,What is polymorphism?,2,5,{8},2,0
+Dense,recursive_mpnet,Recursive,mpnet,Q005,What is polymorphism?,3,29,{8},8,1
+Dense,recursive_mpnet,Recursive,mpnet,Q006,What is abstraction in Java?,1,30,{8},8,1
+Dense,recursive_mpnet,Recursive,mpnet,Q006,What is abstraction in Java?,2,29,{8},8,1
+Dense,recursive_mpnet,Recursive,mpnet,Q006,What is abstraction in Java?,3,156,{8},"48,49",0
+Dense,recursive_mpnet,Recursive,mpnet,Q007,What is encapsulation?,1,30,{8},8,1
+Dense,recursive_mpnet,Recursive,mpnet,Q007,What is encapsulation?,2,29,{8},8,1
+Dense,recursive_mpnet,Recursive,mpnet,Q007,What is encapsulation?,3,33,{8},"9,10",0
+Dense,recursive_mpnet,Recursive,mpnet,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+Dense,recursive_mpnet,Recursive,mpnet,Q008,What are the benefits of inheritance?,2,140,"{8, 9}","43,44",0
+Dense,recursive_mpnet,Recursive,mpnet,Q008,What are the benefits of inheritance?,3,32,"{8, 9}","8,9",1
+Dense,recursive_mpnet,Recursive,mpnet,Q009,How did Java originate?,1,34,{10},10,1
+Dense,recursive_mpnet,Recursive,mpnet,Q009,How did Java originate?,2,2,{10},2,0
+Dense,recursive_mpnet,Recursive,mpnet,Q009,How did Java originate?,3,433,{10},115,0
+Dense,recursive_mpnet,Recursive,mpnet,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+Dense,recursive_mpnet,Recursive,mpnet,Q010,What are the three types of Java comments?,2,39,"{11, 12, 13}","11,12",1
+Dense,recursive_mpnet,Recursive,mpnet,Q010,What are the three types of Java comments?,3,40,"{11, 12, 13}","12,13",1
+Dense,recursive_mpnet,Recursive,mpnet,Q011,What are the two categories of Java data types?,1,44,{14},"14,15",1
+Dense,recursive_mpnet,Recursive,mpnet,Q011,What are the two categories of Java data types?,2,43,{14},"14,15",1
+Dense,recursive_mpnet,Recursive,mpnet,Q011,What are the two categories of Java data types?,3,28,{14},"7,8",0
+Dense,recursive_mpnet,Recursive,mpnet,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+Dense,recursive_mpnet,Recursive,mpnet,Q012,What are the three types of variables in Java?,2,49,{15},16,0
+Dense,recursive_mpnet,Recursive,mpnet,Q012,What are the three types of variables in Java?,3,149,{15},47,0
+Dense,recursive_mpnet,Recursive,mpnet,Q013,What is the difference between scope and lifetime of a variable?,1,48,{16},16,1
+Dense,recursive_mpnet,Recursive,mpnet,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},16,1
+Dense,recursive_mpnet,Recursive,mpnet,Q013,What is the difference between scope and lifetime of a variable?,3,50,{16},16,1
+Dense,recursive_mpnet,Recursive,mpnet,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+Dense,recursive_mpnet,Recursive,mpnet,Q014,What are the different types of operators in Java?,2,55,{17},"17,18",1
+Dense,recursive_mpnet,Recursive,mpnet,Q014,What are the different types of operators in Java?,3,56,{17},18,0
+Dense,recursive_mpnet,Recursive,mpnet,Q015,What is the difference between widening and narrowing type conversion?,1,57,{18},18,1
+Dense,recursive_mpnet,Recursive,mpnet,Q015,What is the difference between widening and narrowing type conversion?,2,58,{18},"18,19",1
+Dense,recursive_mpnet,Recursive,mpnet,Q015,What is the difference between widening and narrowing type conversion?,3,56,{18},18,1
+Dense,recursive_mpnet,Recursive,mpnet,Q016,What is an enum in Java?,1,59,{19},19,1
+Dense,recursive_mpnet,Recursive,mpnet,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+Dense,recursive_mpnet,Recursive,mpnet,Q016,What is an enum in Java?,3,4,{19},2,0
+Dense,recursive_mpnet,Recursive,mpnet,Q017,What is an array in Java?,1,70,"{21, 22}",21,1
+Dense,recursive_mpnet,Recursive,mpnet,Q017,What is an array in Java?,2,129,"{21, 22}",40,0
+Dense,recursive_mpnet,Recursive,mpnet,Q017,What is an array in Java?,3,72,"{21, 22}",21,1
+Dense,recursive_mpnet,Recursive,mpnet,Q018,What is a constructor in Java?,1,83,{25},25,1
+Dense,recursive_mpnet,Recursive,mpnet,Q018,What is a constructor in Java?,2,118,{25},36,0
+Dense,recursive_mpnet,Recursive,mpnet,Q018,What is a constructor in Java?,3,120,{25},37,0
+Dense,recursive_mpnet,Recursive,mpnet,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+Dense,recursive_mpnet,Recursive,mpnet,Q019,What is the purpose of the static keyword in Java?,2,100,{30},30,1
+Dense,recursive_mpnet,Recursive,mpnet,Q019,What is the purpose of the static keyword in Java?,3,103,{30},31,0
+Dense,recursive_mpnet,Recursive,mpnet,Q020,What is a custom exception in Java?,1,190,{60},60,1
+Dense,recursive_mpnet,Recursive,mpnet,Q020,What is a custom exception in Java?,2,172,{60},54,0
+Dense,recursive_mpnet,Recursive,mpnet,Q020,What is a custom exception in Java?,3,189,{60},"59,60",1
+Dense,recursive_mpnet,Recursive,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,1,434,{115},115,1
+Dense,recursive_mpnet,Recursive,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,2,396,{115},"106,107",0
+Dense,recursive_mpnet,Recursive,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,3,392,{115},106,0
+Dense,recursive_bge,Recursive,bge,Q001,What is Object Oriented Programming?,1,26,{7},7,1
+Dense,recursive_bge,Recursive,bge,Q001,What is Object Oriented Programming?,2,25,{7},7,1
+Dense,recursive_bge,Recursive,bge,Q001,What is Object Oriented Programming?,3,2,{7},2,0
+Dense,recursive_bge,Recursive,bge,Q002,What is an object in Java?,1,27,{7},7,1
+Dense,recursive_bge,Recursive,bge,Q002,What is an object in Java?,2,28,{7},"7,8",1
+Dense,recursive_bge,Recursive,bge,Q002,What is an object in Java?,3,26,{7},7,1
+Dense,recursive_bge,Recursive,bge,Q003,What is a class?,1,27,{7},7,1
+Dense,recursive_bge,Recursive,bge,Q003,What is a class?,2,28,{7},"7,8",1
+Dense,recursive_bge,Recursive,bge,Q003,What is a class?,3,166,{7},"51,52",0
+Dense,recursive_bge,Recursive,bge,Q004,What is inheritance in Java?,1,138,{7},"42,43",0
+Dense,recursive_bge,Recursive,bge,Q004,What is inheritance in Java?,2,139,{7},43,0
+Dense,recursive_bge,Recursive,bge,Q004,What is inheritance in Java?,3,28,{7},"7,8",1
+Dense,recursive_bge,Recursive,bge,Q005,What is polymorphism?,1,28,{8},"7,8",1
+Dense,recursive_bge,Recursive,bge,Q005,What is polymorphism?,2,5,{8},2,0
+Dense,recursive_bge,Recursive,bge,Q005,What is polymorphism?,3,29,{8},8,1
+Dense,recursive_bge,Recursive,bge,Q006,What is abstraction in Java?,1,29,{8},8,1
+Dense,recursive_bge,Recursive,bge,Q006,What is abstraction in Java?,2,158,{8},49,0
+Dense,recursive_bge,Recursive,bge,Q006,What is abstraction in Java?,3,156,{8},"48,49",0
+Dense,recursive_bge,Recursive,bge,Q007,What is encapsulation?,1,30,{8},8,1
+Dense,recursive_bge,Recursive,bge,Q007,What is encapsulation?,2,29,{8},8,1
+Dense,recursive_bge,Recursive,bge,Q007,What is encapsulation?,3,15,{8},4,0
+Dense,recursive_bge,Recursive,bge,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+Dense,recursive_bge,Recursive,bge,Q008,What are the benefits of inheritance?,2,15,"{8, 9}",4,0
+Dense,recursive_bge,Recursive,bge,Q008,What are the benefits of inheritance?,3,138,"{8, 9}","42,43",0
+Dense,recursive_bge,Recursive,bge,Q009,How did Java originate?,1,33,{10},"9,10",1
+Dense,recursive_bge,Recursive,bge,Q009,How did Java originate?,2,34,{10},10,1
+Dense,recursive_bge,Recursive,bge,Q009,How did Java originate?,3,2,{10},2,0
+Dense,recursive_bge,Recursive,bge,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+Dense,recursive_bge,Recursive,bge,Q010,What are the three types of Java comments?,2,39,"{11, 12, 13}","11,12",1
+Dense,recursive_bge,Recursive,bge,Q010,What are the three types of Java comments?,3,40,"{11, 12, 13}","12,13",1
+Dense,recursive_bge,Recursive,bge,Q011,What are the two categories of Java data types?,1,44,{14},"14,15",1
+Dense,recursive_bge,Recursive,bge,Q011,What are the two categories of Java data types?,2,107,{14},"32,33",0
+Dense,recursive_bge,Recursive,bge,Q011,What are the two categories of Java data types?,3,42,{14},"13,14",1
+Dense,recursive_bge,Recursive,bge,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+Dense,recursive_bge,Recursive,bge,Q012,What are the three types of variables in Java?,2,49,{15},16,0
+Dense,recursive_bge,Recursive,bge,Q012,What are the three types of variables in Java?,3,46,{15},15,1
+Dense,recursive_bge,Recursive,bge,Q013,What is the difference between scope and lifetime of a variable?,1,48,{16},16,1
+Dense,recursive_bge,Recursive,bge,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},16,1
+Dense,recursive_bge,Recursive,bge,Q013,What is the difference between scope and lifetime of a variable?,3,51,{16},16,1
+Dense,recursive_bge,Recursive,bge,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+Dense,recursive_bge,Recursive,bge,Q014,What are the different types of operators in Java?,2,55,{17},"17,18",1
+Dense,recursive_bge,Recursive,bge,Q014,What are the different types of operators in Java?,3,84,{17},25,0
+Dense,recursive_bge,Recursive,bge,Q015,What is the difference between widening and narrowing type conversion?,1,57,{18},18,1
+Dense,recursive_bge,Recursive,bge,Q015,What is the difference between widening and narrowing type conversion?,2,58,{18},"18,19",1
+Dense,recursive_bge,Recursive,bge,Q015,What is the difference between widening and narrowing type conversion?,3,56,{18},18,1
+Dense,recursive_bge,Recursive,bge,Q016,What is an enum in Java?,1,59,{19},19,1
+Dense,recursive_bge,Recursive,bge,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+Dense,recursive_bge,Recursive,bge,Q016,What is an enum in Java?,3,4,{19},2,0
+Dense,recursive_bge,Recursive,bge,Q017,What is an array in Java?,1,70,"{21, 22}",21,1
+Dense,recursive_bge,Recursive,bge,Q017,What is an array in Java?,2,129,"{21, 22}",40,0
+Dense,recursive_bge,Recursive,bge,Q017,What is an array in Java?,3,76,"{21, 22}","22,23",1
+Dense,recursive_bge,Recursive,bge,Q018,What is a constructor in Java?,1,83,{25},25,1
+Dense,recursive_bge,Recursive,bge,Q018,What is a constructor in Java?,2,87,{25},26,0
+Dense,recursive_bge,Recursive,bge,Q018,What is a constructor in Java?,3,118,{25},36,0
+Dense,recursive_bge,Recursive,bge,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+Dense,recursive_bge,Recursive,bge,Q019,What is the purpose of the static keyword in Java?,2,102,{30},31,0
+Dense,recursive_bge,Recursive,bge,Q019,What is the purpose of the static keyword in Java?,3,103,{30},31,0
+Dense,recursive_bge,Recursive,bge,Q020,What is a custom exception in Java?,1,190,{60},60,1
+Dense,recursive_bge,Recursive,bge,Q020,What is a custom exception in Java?,2,189,{60},"59,60",1
+Dense,recursive_bge,Recursive,bge,Q020,What is a custom exception in Java?,3,191,{60},60,1
+Dense,recursive_bge,Recursive,bge,Q021,What are the limitations of AWT and what features does Swing provide?,1,434,{115},115,1
+Dense,recursive_bge,Recursive,bge,Q021,What are the limitations of AWT and what features does Swing provide?,2,396,{115},"106,107",0
+Dense,recursive_bge,Recursive,bge,Q021,What are the limitations of AWT and what features does Swing provide?,3,394,{115},106,0
+Dense,semantic_minilm,Semantic,minilm,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+Dense,semantic_minilm,Semantic,minilm,Q001,What is Object Oriented Programming?,2,14,{7},3,0
+Dense,semantic_minilm,Semantic,minilm,Q001,What is Object Oriented Programming?,3,29,{7},7,1
+Dense,semantic_minilm,Semantic,minilm,Q002,What is an object in Java?,1,171,{7},47,0
+Dense,semantic_minilm,Semantic,minilm,Q002,What is an object in Java?,2,137,{7},36,0
+Dense,semantic_minilm,Semantic,minilm,Q002,What is an object in Java?,3,30,{7},"7,8",1
+Dense,semantic_minilm,Semantic,minilm,Q003,What is a class?,1,30,{7},"7,8",1
+Dense,semantic_minilm,Semantic,minilm,Q003,What is a class?,2,54,{7},16,0
+Dense,semantic_minilm,Semantic,minilm,Q003,What is a class?,3,7,{7},2,0
+Dense,semantic_minilm,Semantic,minilm,Q004,What is inheritance in Java?,1,160,{7},43,0
+Dense,semantic_minilm,Semantic,minilm,Q004,What is inheritance in Java?,2,30,{7},"7,8",1
+Dense,semantic_minilm,Semantic,minilm,Q004,What is inheritance in Java?,3,6,{7},2,0
+Dense,semantic_minilm,Semantic,minilm,Q005,What is polymorphism?,1,31,{8},8,1
+Dense,semantic_minilm,Semantic,minilm,Q005,What is polymorphism?,2,30,{8},"7,8",1
+Dense,semantic_minilm,Semantic,minilm,Q005,What is polymorphism?,3,29,{8},7,0
+Dense,semantic_minilm,Semantic,minilm,Q006,What is abstraction in Java?,1,32,{8},8,1
+Dense,semantic_minilm,Semantic,minilm,Q006,What is abstraction in Java?,2,181,{8},49,0
+Dense,semantic_minilm,Semantic,minilm,Q006,What is abstraction in Java?,3,180,{8},49,0
+Dense,semantic_minilm,Semantic,minilm,Q007,What is encapsulation?,1,33,{8},8,1
+Dense,semantic_minilm,Semantic,minilm,Q007,What is encapsulation?,2,346,{8},86,0
+Dense,semantic_minilm,Semantic,minilm,Q007,What is encapsulation?,3,32,{8},8,1
+Dense,semantic_minilm,Semantic,minilm,Q008,What are the benefits of inheritance?,1,248,"{8, 9}",67,0
+Dense,semantic_minilm,Semantic,minilm,Q008,What are the benefits of inheritance?,2,33,"{8, 9}",8,1
+Dense,semantic_minilm,Semantic,minilm,Q008,What are the benefits of inheritance?,3,34,"{8, 9}",8,1
+Dense,semantic_minilm,Semantic,minilm,Q009,How did Java originate?,1,36,{10},10,1
+Dense,semantic_minilm,Semantic,minilm,Q009,How did Java originate?,2,4,{10},2,0
+Dense,semantic_minilm,Semantic,minilm,Q009,How did Java originate?,3,38,{10},10,1
+Dense,semantic_minilm,Semantic,minilm,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+Dense,semantic_minilm,Semantic,minilm,Q010,What are the three types of Java comments?,2,40,"{11, 12, 13}",11,1
+Dense,semantic_minilm,Semantic,minilm,Q010,What are the three types of Java comments?,3,42,"{11, 12, 13}","11,12",1
+Dense,semantic_minilm,Semantic,minilm,Q011,What are the two categories of Java data types?,1,46,{14},"14,15",1
+Dense,semantic_minilm,Semantic,minilm,Q011,What are the two categories of Java data types?,2,4,{14},2,0
+Dense,semantic_minilm,Semantic,minilm,Q011,What are the two categories of Java data types?,3,45,{14},"13,14",1
+Dense,semantic_minilm,Semantic,minilm,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+Dense,semantic_minilm,Semantic,minilm,Q012,What are the three types of variables in Java?,2,47,{15},15,1
+Dense,semantic_minilm,Semantic,minilm,Q012,What are the three types of variables in Java?,3,4,{15},2,0
+Dense,semantic_minilm,Semantic,minilm,Q013,What is the difference between scope and lifetime of a variable?,1,60,{16},16,1
+Dense,semantic_minilm,Semantic,minilm,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},"15,16",1
+Dense,semantic_minilm,Semantic,minilm,Q013,What is the difference between scope and lifetime of a variable?,3,58,{16},16,1
+Dense,semantic_minilm,Semantic,minilm,Q014,What are the different types of operators in Java?,1,61,{17},17,1
+Dense,semantic_minilm,Semantic,minilm,Q014,What are the different types of operators in Java?,2,62,{17},"17,18",1
+Dense,semantic_minilm,Semantic,minilm,Q014,What are the different types of operators in Java?,3,4,{17},2,0
+Dense,semantic_minilm,Semantic,minilm,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+Dense,semantic_minilm,Semantic,minilm,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+Dense,semantic_minilm,Semantic,minilm,Q015,What is the difference between widening and narrowing type conversion?,3,161,{18},43,0
+Dense,semantic_minilm,Semantic,minilm,Q016,What is an enum in Java?,1,68,{19},19,1
+Dense,semantic_minilm,Semantic,minilm,Q016,What is an enum in Java?,2,66,{19},"18,19",1
+Dense,semantic_minilm,Semantic,minilm,Q016,What is an enum in Java?,3,33,{19},8,0
+Dense,semantic_minilm,Semantic,minilm,Q017,What is an array in Java?,1,85,"{21, 22}",21,1
+Dense,semantic_minilm,Semantic,minilm,Q017,What is an array in Java?,2,15,"{21, 22}",3,0
+Dense,semantic_minilm,Semantic,minilm,Q017,What is an array in Java?,3,4,"{21, 22}",2,0
+Dense,semantic_minilm,Semantic,minilm,Q018,What is a constructor in Java?,1,100,{25},25,1
+Dense,semantic_minilm,Semantic,minilm,Q018,What is a constructor in Java?,2,136,{25},36,0
+Dense,semantic_minilm,Semantic,minilm,Q018,What is a constructor in Java?,3,137,{25},36,0
+Dense,semantic_minilm,Semantic,minilm,Q019,What is the purpose of the static keyword in Java?,1,121,{30},31,0
+Dense,semantic_minilm,Semantic,minilm,Q019,What is the purpose of the static keyword in Java?,2,117,{30},30,1
+Dense,semantic_minilm,Semantic,minilm,Q019,What is the purpose of the static keyword in Java?,3,120,{30},"30,31",1
+Dense,semantic_minilm,Semantic,minilm,Q020,What is a custom exception in Java?,1,220,{60},60,1
+Dense,semantic_minilm,Semantic,minilm,Q020,What is a custom exception in Java?,2,219,{60},60,1
+Dense,semantic_minilm,Semantic,minilm,Q020,What is a custom exception in Java?,3,198,{60},54,0
+Dense,semantic_minilm,Semantic,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,1,433,{115},106,0
+Dense,semantic_minilm,Semantic,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,2,474,{115},115,1
+Dense,semantic_minilm,Semantic,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,3,432,{115},106,0
+Dense,semantic_mpnet,Semantic,mpnet,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+Dense,semantic_mpnet,Semantic,mpnet,Q001,What is Object Oriented Programming?,2,14,{7},3,0
+Dense,semantic_mpnet,Semantic,mpnet,Q001,What is Object Oriented Programming?,3,29,{7},7,1
+Dense,semantic_mpnet,Semantic,mpnet,Q002,What is an object in Java?,1,171,{7},47,0
+Dense,semantic_mpnet,Semantic,mpnet,Q002,What is an object in Java?,2,29,{7},7,1
+Dense,semantic_mpnet,Semantic,mpnet,Q002,What is an object in Java?,3,30,{7},"7,8",1
+Dense,semantic_mpnet,Semantic,mpnet,Q003,What is a class?,1,171,{7},47,0
+Dense,semantic_mpnet,Semantic,mpnet,Q003,What is a class?,2,7,{7},2,0
+Dense,semantic_mpnet,Semantic,mpnet,Q003,What is a class?,3,30,{7},"7,8",1
+Dense,semantic_mpnet,Semantic,mpnet,Q004,What is inheritance in Java?,1,160,{7},43,0
+Dense,semantic_mpnet,Semantic,mpnet,Q004,What is inheritance in Java?,2,30,{7},"7,8",1
+Dense,semantic_mpnet,Semantic,mpnet,Q004,What is inheritance in Java?,3,162,{7},"43,44",0
+Dense,semantic_mpnet,Semantic,mpnet,Q005,What is polymorphism?,1,31,{8},8,1
+Dense,semantic_mpnet,Semantic,mpnet,Q005,What is polymorphism?,2,30,{8},"7,8",1
+Dense,semantic_mpnet,Semantic,mpnet,Q005,What is polymorphism?,3,6,{8},2,0
+Dense,semantic_mpnet,Semantic,mpnet,Q006,What is abstraction in Java?,1,180,{8},49,0
+Dense,semantic_mpnet,Semantic,mpnet,Q006,What is abstraction in Java?,2,32,{8},8,1
+Dense,semantic_mpnet,Semantic,mpnet,Q006,What is abstraction in Java?,3,17,{8},4,0
+Dense,semantic_mpnet,Semantic,mpnet,Q007,What is encapsulation?,1,33,{8},8,1
+Dense,semantic_mpnet,Semantic,mpnet,Q007,What is encapsulation?,2,32,{8},8,1
+Dense,semantic_mpnet,Semantic,mpnet,Q007,What is encapsulation?,3,183,{8},49,0
+Dense,semantic_mpnet,Semantic,mpnet,Q008,What are the benefits of inheritance?,1,248,"{8, 9}",67,0
+Dense,semantic_mpnet,Semantic,mpnet,Q008,What are the benefits of inheritance?,2,33,"{8, 9}",8,1
+Dense,semantic_mpnet,Semantic,mpnet,Q008,What are the benefits of inheritance?,3,162,"{8, 9}","43,44",0
+Dense,semantic_mpnet,Semantic,mpnet,Q009,How did Java originate?,1,36,{10},10,1
+Dense,semantic_mpnet,Semantic,mpnet,Q009,How did Java originate?,2,35,{10},"9,10",1
+Dense,semantic_mpnet,Semantic,mpnet,Q009,How did Java originate?,3,39,{10},"10,11",1
+Dense,semantic_mpnet,Semantic,mpnet,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+Dense,semantic_mpnet,Semantic,mpnet,Q010,What are the three types of Java comments?,2,40,"{11, 12, 13}",11,1
+Dense,semantic_mpnet,Semantic,mpnet,Q010,What are the three types of Java comments?,3,42,"{11, 12, 13}","11,12",1
+Dense,semantic_mpnet,Semantic,mpnet,Q011,What are the two categories of Java data types?,1,46,{14},"14,15",1
+Dense,semantic_mpnet,Semantic,mpnet,Q011,What are the two categories of Java data types?,2,48,{14},15,0
+Dense,semantic_mpnet,Semantic,mpnet,Q011,What are the two categories of Java data types?,3,65,{14},18,0
+Dense,semantic_mpnet,Semantic,mpnet,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+Dense,semantic_mpnet,Semantic,mpnet,Q012,What are the three types of variables in Java?,2,47,{15},15,1
+Dense,semantic_mpnet,Semantic,mpnet,Q012,What are the three types of variables in Java?,3,55,{15},16,0
+Dense,semantic_mpnet,Semantic,mpnet,Q013,What is the difference between scope and lifetime of a variable?,1,60,{16},16,1
+Dense,semantic_mpnet,Semantic,mpnet,Q013,What is the difference between scope and lifetime of a variable?,2,58,{16},16,1
+Dense,semantic_mpnet,Semantic,mpnet,Q013,What is the difference between scope and lifetime of a variable?,3,52,{16},"15,16",1
+Dense,semantic_mpnet,Semantic,mpnet,Q014,What are the different types of operators in Java?,1,61,{17},17,1
+Dense,semantic_mpnet,Semantic,mpnet,Q014,What are the different types of operators in Java?,2,62,{17},"17,18",1
+Dense,semantic_mpnet,Semantic,mpnet,Q014,What are the different types of operators in Java?,3,45,{17},"13,14",0
+Dense,semantic_mpnet,Semantic,mpnet,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+Dense,semantic_mpnet,Semantic,mpnet,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+Dense,semantic_mpnet,Semantic,mpnet,Q015,What is the difference between widening and narrowing type conversion?,3,46,{18},"14,15",0
+Dense,semantic_mpnet,Semantic,mpnet,Q016,What is an enum in Java?,1,68,{19},19,1
+Dense,semantic_mpnet,Semantic,mpnet,Q016,What is an enum in Java?,2,66,{19},"18,19",1
+Dense,semantic_mpnet,Semantic,mpnet,Q016,What is an enum in Java?,3,47,{19},15,0
+Dense,semantic_mpnet,Semantic,mpnet,Q017,What is an array in Java?,1,85,"{21, 22}",21,1
+Dense,semantic_mpnet,Semantic,mpnet,Q017,What is an array in Java?,2,47,"{21, 22}",15,0
+Dense,semantic_mpnet,Semantic,mpnet,Q017,What is an array in Java?,3,87,"{21, 22}","21,22",1
+Dense,semantic_mpnet,Semantic,mpnet,Q018,What is a constructor in Java?,1,136,{25},36,0
+Dense,semantic_mpnet,Semantic,mpnet,Q018,What is a constructor in Java?,2,100,{25},25,1
+Dense,semantic_mpnet,Semantic,mpnet,Q018,What is a constructor in Java?,3,105,{25},26,0
+Dense,semantic_mpnet,Semantic,mpnet,Q019,What is the purpose of the static keyword in Java?,1,117,{30},30,1
+Dense,semantic_mpnet,Semantic,mpnet,Q019,What is the purpose of the static keyword in Java?,2,116,{30},"29,30",1
+Dense,semantic_mpnet,Semantic,mpnet,Q019,What is the purpose of the static keyword in Java?,3,121,{30},31,0
+Dense,semantic_mpnet,Semantic,mpnet,Q020,What is a custom exception in Java?,1,220,{60},60,1
+Dense,semantic_mpnet,Semantic,mpnet,Q020,What is a custom exception in Java?,2,198,{60},54,0
+Dense,semantic_mpnet,Semantic,mpnet,Q020,What is a custom exception in Java?,3,197,{60},54,0
+Dense,semantic_mpnet,Semantic,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,1,474,{115},115,1
+Dense,semantic_mpnet,Semantic,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,2,433,{115},106,0
+Dense,semantic_mpnet,Semantic,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,3,432,{115},106,0
+Dense,semantic_bge,Semantic,bge,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+Dense,semantic_bge,Semantic,bge,Q001,What is Object Oriented Programming?,2,27,{7},"6,7",1
+Dense,semantic_bge,Semantic,bge,Q001,What is Object Oriented Programming?,3,14,{7},3,0
+Dense,semantic_bge,Semantic,bge,Q002,What is an object in Java?,1,171,{7},47,0
+Dense,semantic_bge,Semantic,bge,Q002,What is an object in Java?,2,173,{7},47,0
+Dense,semantic_bge,Semantic,bge,Q002,What is an object in Java?,3,29,{7},7,1
+Dense,semantic_bge,Semantic,bge,Q003,What is a class?,1,171,{7},47,0
+Dense,semantic_bge,Semantic,bge,Q003,What is a class?,2,30,{7},"7,8",1
+Dense,semantic_bge,Semantic,bge,Q003,What is a class?,3,178,{7},"48,49",0
+Dense,semantic_bge,Semantic,bge,Q004,What is inheritance in Java?,1,159,{7},"42,43",0
+Dense,semantic_bge,Semantic,bge,Q004,What is inheritance in Java?,2,160,{7},43,0
+Dense,semantic_bge,Semantic,bge,Q004,What is inheritance in Java?,3,30,{7},"7,8",1
+Dense,semantic_bge,Semantic,bge,Q005,What is polymorphism?,1,30,{8},"7,8",1
+Dense,semantic_bge,Semantic,bge,Q005,What is polymorphism?,2,31,{8},8,1
+Dense,semantic_bge,Semantic,bge,Q005,What is polymorphism?,3,6,{8},2,0
+Dense,semantic_bge,Semantic,bge,Q006,What is abstraction in Java?,1,32,{8},8,1
+Dense,semantic_bge,Semantic,bge,Q006,What is abstraction in Java?,2,181,{8},49,0
+Dense,semantic_bge,Semantic,bge,Q006,What is abstraction in Java?,3,178,{8},"48,49",0
+Dense,semantic_bge,Semantic,bge,Q007,What is encapsulation?,1,33,{8},8,1
+Dense,semantic_bge,Semantic,bge,Q007,What is encapsulation?,2,32,{8},8,1
+Dense,semantic_bge,Semantic,bge,Q007,What is encapsulation?,3,346,{8},86,0
+Dense,semantic_bge,Semantic,bge,Q008,What are the benefits of inheritance?,1,33,"{8, 9}",8,1
+Dense,semantic_bge,Semantic,bge,Q008,What are the benefits of inheritance?,2,17,"{8, 9}",4,0
+Dense,semantic_bge,Semantic,bge,Q008,What are the benefits of inheritance?,3,34,"{8, 9}",8,1
+Dense,semantic_bge,Semantic,bge,Q009,How did Java originate?,1,35,{10},"9,10",1
+Dense,semantic_bge,Semantic,bge,Q009,How did Java originate?,2,36,{10},10,1
+Dense,semantic_bge,Semantic,bge,Q009,How did Java originate?,3,4,{10},2,0
+Dense,semantic_bge,Semantic,bge,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+Dense,semantic_bge,Semantic,bge,Q010,What are the three types of Java comments?,2,40,"{11, 12, 13}",11,1
+Dense,semantic_bge,Semantic,bge,Q010,What are the three types of Java comments?,3,42,"{11, 12, 13}","11,12",1
+Dense,semantic_bge,Semantic,bge,Q011,What are the two categories of Java data types?,1,46,{14},"14,15",1
+Dense,semantic_bge,Semantic,bge,Q011,What are the two categories of Java data types?,2,45,{14},"13,14",1
+Dense,semantic_bge,Semantic,bge,Q011,What are the two categories of Java data types?,3,48,{14},15,0
+Dense,semantic_bge,Semantic,bge,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+Dense,semantic_bge,Semantic,bge,Q012,What are the three types of variables in Java?,2,55,{15},16,0
+Dense,semantic_bge,Semantic,bge,Q012,What are the three types of variables in Java?,3,47,{15},15,1
+Dense,semantic_bge,Semantic,bge,Q013,What is the difference between scope and lifetime of a variable?,1,60,{16},16,1
+Dense,semantic_bge,Semantic,bge,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},"15,16",1
+Dense,semantic_bge,Semantic,bge,Q013,What is the difference between scope and lifetime of a variable?,3,58,{16},16,1
+Dense,semantic_bge,Semantic,bge,Q014,What are the different types of operators in Java?,1,61,{17},17,1
+Dense,semantic_bge,Semantic,bge,Q014,What are the different types of operators in Java?,2,62,{17},"17,18",1
+Dense,semantic_bge,Semantic,bge,Q014,What are the different types of operators in Java?,3,48,{17},15,0
+Dense,semantic_bge,Semantic,bge,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+Dense,semantic_bge,Semantic,bge,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+Dense,semantic_bge,Semantic,bge,Q015,What is the difference between widening and narrowing type conversion?,3,161,{18},43,0
+Dense,semantic_bge,Semantic,bge,Q016,What is an enum in Java?,1,68,{19},19,1
+Dense,semantic_bge,Semantic,bge,Q016,What is an enum in Java?,2,66,{19},"18,19",1
+Dense,semantic_bge,Semantic,bge,Q016,What is an enum in Java?,3,145,{19},39,0
+Dense,semantic_bge,Semantic,bge,Q017,What is an array in Java?,1,85,"{21, 22}",21,1
+Dense,semantic_bge,Semantic,bge,Q017,What is an array in Java?,2,92,"{21, 22}","22,23",1
+Dense,semantic_bge,Semantic,bge,Q017,What is an array in Java?,3,90,"{21, 22}",22,1
+Dense,semantic_bge,Semantic,bge,Q018,What is a constructor in Java?,1,100,{25},25,1
+Dense,semantic_bge,Semantic,bge,Q018,What is a constructor in Java?,2,137,{25},36,0
+Dense,semantic_bge,Semantic,bge,Q018,What is a constructor in Java?,3,139,{25},37,0
+Dense,semantic_bge,Semantic,bge,Q019,What is the purpose of the static keyword in Java?,1,117,{30},30,1
+Dense,semantic_bge,Semantic,bge,Q019,What is the purpose of the static keyword in Java?,2,116,{30},"29,30",1
+Dense,semantic_bge,Semantic,bge,Q019,What is the purpose of the static keyword in Java?,3,121,{30},31,0
+Dense,semantic_bge,Semantic,bge,Q020,What is a custom exception in Java?,1,220,{60},60,1
+Dense,semantic_bge,Semantic,bge,Q020,What is a custom exception in Java?,2,219,{60},60,1
+Dense,semantic_bge,Semantic,bge,Q020,What is a custom exception in Java?,3,218,{60},"59,60",1
+Dense,semantic_bge,Semantic,bge,Q021,What are the limitations of AWT and what features does Swing provide?,1,474,{115},115,1
+Dense,semantic_bge,Semantic,bge,Q021,What are the limitations of AWT and what features does Swing provide?,2,432,{115},106,0
+Dense,semantic_bge,Semantic,bge,Q021,What are the limitations of AWT and what features does Swing provide?,3,433,{115},106,0
+BM25,BM25,Fixed,Not Applicable,Q001,What is Object Oriented Programming?,1,23,{7},7,1
+BM25,BM25,Fixed,Not Applicable,Q001,What is Object Oriented Programming?,2,24,{7},7,1
+BM25,BM25,Fixed,Not Applicable,Q001,What is Object Oriented Programming?,3,136,{7},47,0
+BM25,BM25,Fixed,Not Applicable,Q002,What is an object in Java?,1,155,{7},54,0
+BM25,BM25,Fixed,Not Applicable,Q002,What is an object in Java?,2,136,{7},47,0
+BM25,BM25,Fixed,Not Applicable,Q002,What is an object in Java?,3,135,{7},47,0
+BM25,BM25,Fixed,Not Applicable,Q003,What is a class?,1,303,{7},94,0
+BM25,BM25,Fixed,Not Applicable,Q003,What is a class?,2,86,{7},"28,29",0
+BM25,BM25,Fixed,Not Applicable,Q003,What is a class?,3,136,{7},47,0
+BM25,BM25,Fixed,Not Applicable,Q004,What is inheritance in Java?,1,125,{7},43,0
+BM25,BM25,Fixed,Not Applicable,Q004,What is inheritance in Java?,2,155,{7},54,0
+BM25,BM25,Fixed,Not Applicable,Q004,What is inheritance in Java?,3,86,{7},"28,29",0
+BM25,BM25,Fixed,Not Applicable,Q005,What is polymorphism?,1,25,{8},"7,8",1
+BM25,BM25,Fixed,Not Applicable,Q005,What is polymorphism?,2,26,{8},8,1
+BM25,BM25,Fixed,Not Applicable,Q005,What is polymorphism?,3,155,{8},54,0
+BM25,BM25,Fixed,Not Applicable,Q006,What is abstraction in Java?,1,142,{8},49,0
+BM25,BM25,Fixed,Not Applicable,Q006,What is abstraction in Java?,2,27,{8},8,1
+BM25,BM25,Fixed,Not Applicable,Q006,What is abstraction in Java?,3,155,{8},54,0
+BM25,BM25,Fixed,Not Applicable,Q007,What is encapsulation?,1,27,{8},8,1
+BM25,BM25,Fixed,Not Applicable,Q007,What is encapsulation?,2,155,{8},54,0
+BM25,BM25,Fixed,Not Applicable,Q007,What is encapsulation?,3,2,{8},2,0
+BM25,BM25,Fixed,Not Applicable,Q008,What are the benefits of inheritance?,1,28,"{8, 9}",8,1
+BM25,BM25,Fixed,Not Applicable,Q008,What are the benefits of inheritance?,2,2,"{8, 9}",2,0
+BM25,BM25,Fixed,Not Applicable,Q008,What are the benefits of inheritance?,3,12,"{8, 9}","3,4",0
+BM25,BM25,Fixed,Not Applicable,Q009,How did Java originate?,1,153,{10},"52,53",0
+BM25,BM25,Fixed,Not Applicable,Q009,How did Java originate?,2,10,{10},3,0
+BM25,BM25,Fixed,Not Applicable,Q009,How did Java originate?,3,9,{10},3,0
+BM25,BM25,Fixed,Not Applicable,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+BM25,BM25,Fixed,Not Applicable,Q010,What are the three types of Java comments?,2,41,"{11, 12, 13}","14,15",0
+BM25,BM25,Fixed,Not Applicable,Q010,What are the three types of Java comments?,3,3,"{11, 12, 13}",2,0
+BM25,BM25,Fixed,Not Applicable,Q011,What are the two categories of Java data types?,1,53,{14},18,0
+BM25,BM25,Fixed,Not Applicable,Q011,What are the two categories of Java data types?,2,41,{14},"14,15",1
+BM25,BM25,Fixed,Not Applicable,Q011,What are the two categories of Java data types?,3,40,{14},14,1
+BM25,BM25,Fixed,Not Applicable,Q012,What are the three types of variables in Java?,1,41,{15},"14,15",1
+BM25,BM25,Fixed,Not Applicable,Q012,What are the three types of variables in Java?,2,46,{15},16,0
+BM25,BM25,Fixed,Not Applicable,Q012,What are the three types of variables in Java?,3,45,{15},16,0
+BM25,BM25,Fixed,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,1,44,{16},"15,16",1
+BM25,BM25,Fixed,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,2,49,{16},16,1
+BM25,BM25,Fixed,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,3,48,{16},16,1
+BM25,BM25,Fixed,Not Applicable,Q014,What are the different types of operators in Java?,1,50,{17},"16,17,18",1
+BM25,BM25,Fixed,Not Applicable,Q014,What are the different types of operators in Java?,2,39,{17},"13,14",0
+BM25,BM25,Fixed,Not Applicable,Q014,What are the different types of operators in Java?,3,51,{17},"17,18",1
+BM25,BM25,Fixed,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,1,54,{18},"18,19",1
+BM25,BM25,Fixed,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,2,53,{18},18,1
+BM25,BM25,Fixed,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,3,52,{18},18,1
+BM25,BM25,Fixed,Not Applicable,Q016,What is an enum in Java?,1,55,{19},"18,19",1
+BM25,BM25,Fixed,Not Applicable,Q016,What is an enum in Java?,2,155,{19},54,0
+BM25,BM25,Fixed,Not Applicable,Q016,What is an enum in Java?,3,56,{19},19,1
+BM25,BM25,Fixed,Not Applicable,Q017,What is an array in Java?,1,155,"{21, 22}",54,0
+BM25,BM25,Fixed,Not Applicable,Q017,What is an array in Java?,2,66,"{21, 22}",21,1
+BM25,BM25,Fixed,Not Applicable,Q017,What is an array in Java?,3,70,"{21, 22}","22,23",1
+BM25,BM25,Fixed,Not Applicable,Q018,What is a constructor in Java?,1,108,{25},"36,37",0
+BM25,BM25,Fixed,Not Applicable,Q018,What is a constructor in Java?,2,107,{25},36,0
+BM25,BM25,Fixed,Not Applicable,Q018,What is a constructor in Java?,3,79,{25},26,0
+BM25,BM25,Fixed,Not Applicable,Q019,What is the purpose of the static keyword in Java?,1,155,{30},54,0
+BM25,BM25,Fixed,Not Applicable,Q019,What is the purpose of the static keyword in Java?,2,134,{30},47,0
+BM25,BM25,Fixed,Not Applicable,Q019,What is the purpose of the static keyword in Java?,3,167,{30},58,0
+BM25,BM25,Fixed,Not Applicable,Q020,What is a custom exception in Java?,1,167,{60},58,0
+BM25,BM25,Fixed,Not Applicable,Q020,What is a custom exception in Java?,2,172,{60},"59,60",1
+BM25,BM25,Fixed,Not Applicable,Q020,What is a custom exception in Java?,3,173,{60},60,1
+BM25,BM25,Fixed,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,1,381,{115},115,1
+BM25,BM25,Fixed,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,2,86,{115},"28,29",0
+BM25,BM25,Fixed,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,3,365,{115},111,0
+BM25,BM25,Recursive,Not Applicable,Q001,What is Object Oriented Programming?,1,25,{7},7,1
+BM25,BM25,Recursive,Not Applicable,Q001,What is Object Oriented Programming?,2,26,{7},7,1
+BM25,BM25,Recursive,Not Applicable,Q001,What is Object Oriented Programming?,3,151,{7},"47,48",0
+BM25,BM25,Recursive,Not Applicable,Q002,What is an object in Java?,1,172,{7},54,0
+BM25,BM25,Recursive,Not Applicable,Q002,What is an object in Java?,2,151,{7},"47,48",0
+BM25,BM25,Recursive,Not Applicable,Q002,What is an object in Java?,3,150,{7},47,0
+BM25,BM25,Recursive,Not Applicable,Q003,What is a class?,1,346,{7},94,0
+BM25,BM25,Recursive,Not Applicable,Q003,What is a class?,2,96,{7},29,0
+BM25,BM25,Recursive,Not Applicable,Q003,What is a class?,3,172,{7},54,0
+BM25,BM25,Recursive,Not Applicable,Q004,What is inheritance in Java?,1,172,{7},54,0
+BM25,BM25,Recursive,Not Applicable,Q004,What is inheritance in Java?,2,138,{7},"42,43",0
+BM25,BM25,Recursive,Not Applicable,Q004,What is inheritance in Java?,3,158,{7},49,0
+BM25,BM25,Recursive,Not Applicable,Q005,What is polymorphism?,1,28,{8},"7,8",1
+BM25,BM25,Recursive,Not Applicable,Q005,What is polymorphism?,2,172,{8},54,0
+BM25,BM25,Recursive,Not Applicable,Q005,What is polymorphism?,3,27,{8},7,0
+BM25,BM25,Recursive,Not Applicable,Q006,What is abstraction in Java?,1,158,{8},49,0
+BM25,BM25,Recursive,Not Applicable,Q006,What is abstraction in Java?,2,29,{8},8,1
+BM25,BM25,Recursive,Not Applicable,Q006,What is abstraction in Java?,3,172,{8},54,0
+BM25,BM25,Recursive,Not Applicable,Q007,What is encapsulation?,1,30,{8},8,1
+BM25,BM25,Recursive,Not Applicable,Q007,What is encapsulation?,2,27,{8},7,0
+BM25,BM25,Recursive,Not Applicable,Q007,What is encapsulation?,3,172,{8},54,0
+BM25,BM25,Recursive,Not Applicable,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+BM25,BM25,Recursive,Not Applicable,Q008,What are the benefits of inheritance?,2,30,"{8, 9}",8,1
+BM25,BM25,Recursive,Not Applicable,Q008,What are the benefits of inheritance?,3,3,"{8, 9}",2,0
+BM25,BM25,Recursive,Not Applicable,Q009,How did Java originate?,1,170,{10},"52,53",0
+BM25,BM25,Recursive,Not Applicable,Q009,How did Java originate?,2,247,{10},"72,73",0
+BM25,BM25,Recursive,Not Applicable,Q009,How did Java originate?,3,11,{10},3,0
+BM25,BM25,Recursive,Not Applicable,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+BM25,BM25,Recursive,Not Applicable,Q010,What are the three types of Java comments?,2,44,"{11, 12, 13}","14,15",0
+BM25,BM25,Recursive,Not Applicable,Q010,What are the three types of Java comments?,3,173,"{11, 12, 13}",54,0
+BM25,BM25,Recursive,Not Applicable,Q011,What are the two categories of Java data types?,1,42,{14},"13,14",1
+BM25,BM25,Recursive,Not Applicable,Q011,What are the two categories of Java data types?,2,44,{14},"14,15",1
+BM25,BM25,Recursive,Not Applicable,Q011,What are the two categories of Java data types?,3,57,{14},18,0
+BM25,BM25,Recursive,Not Applicable,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+BM25,BM25,Recursive,Not Applicable,Q012,What are the three types of variables in Java?,2,53,{15},"16,17",0
+BM25,BM25,Recursive,Not Applicable,Q012,What are the three types of variables in Java?,3,49,{15},16,0
+BM25,BM25,Recursive,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,1,52,{16},16,1
+BM25,BM25,Recursive,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,2,48,{16},16,1
+BM25,BM25,Recursive,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,3,50,{16},16,1
+BM25,BM25,Recursive,Not Applicable,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+BM25,BM25,Recursive,Not Applicable,Q014,What are the different types of operators in Java?,2,42,{17},"13,14",0
+BM25,BM25,Recursive,Not Applicable,Q014,What are the different types of operators in Java?,3,55,{17},"17,18",1
+BM25,BM25,Recursive,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,1,58,{18},"18,19",1
+BM25,BM25,Recursive,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,2,57,{18},18,1
+BM25,BM25,Recursive,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,3,174,{18},54,0
+BM25,BM25,Recursive,Not Applicable,Q016,What is an enum in Java?,1,59,{19},19,1
+BM25,BM25,Recursive,Not Applicable,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+BM25,BM25,Recursive,Not Applicable,Q016,What is an enum in Java?,3,172,{19},54,0
+BM25,BM25,Recursive,Not Applicable,Q017,What is an array in Java?,1,72,"{21, 22}",21,1
+BM25,BM25,Recursive,Not Applicable,Q017,What is an array in Java?,2,129,"{21, 22}",40,0
+BM25,BM25,Recursive,Not Applicable,Q017,What is an array in Java?,3,172,"{21, 22}",54,0
+BM25,BM25,Recursive,Not Applicable,Q018,What is a constructor in Java?,1,118,{25},36,0
+BM25,BM25,Recursive,Not Applicable,Q018,What is a constructor in Java?,2,83,{25},25,1
+BM25,BM25,Recursive,Not Applicable,Q018,What is a constructor in Java?,3,84,{25},25,1
+BM25,BM25,Recursive,Not Applicable,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+BM25,BM25,Recursive,Not Applicable,Q019,What is the purpose of the static keyword in Java?,2,185,{30},"58,59",0
+BM25,BM25,Recursive,Not Applicable,Q019,What is the purpose of the static keyword in Java?,3,172,{30},54,0
+BM25,BM25,Recursive,Not Applicable,Q020,What is a custom exception in Java?,1,190,{60},60,1
+BM25,BM25,Recursive,Not Applicable,Q020,What is a custom exception in Java?,2,185,{60},"58,59",0
+BM25,BM25,Recursive,Not Applicable,Q020,What is a custom exception in Java?,3,172,{60},54,0
+BM25,BM25,Recursive,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,1,415,{115},111,0
+BM25,BM25,Recursive,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,2,434,{115},115,1
+BM25,BM25,Recursive,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,3,96,{115},29,0
+BM25,BM25,Semantic,Not Applicable,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+BM25,BM25,Semantic,Not Applicable,Q001,What is Object Oriented Programming?,2,3,{7},2,0
+BM25,BM25,Semantic,Not Applicable,Q001,What is Object Oriented Programming?,3,173,{7},47,0
+BM25,BM25,Semantic,Not Applicable,Q002,What is an object in Java?,1,173,{7},47,0
+BM25,BM25,Semantic,Not Applicable,Q002,What is an object in Java?,2,198,{7},54,0
+BM25,BM25,Semantic,Not Applicable,Q002,What is an object in Java?,3,148,{7},40,0
+BM25,BM25,Semantic,Not Applicable,Q003,What is a class?,1,173,{7},47,0
+BM25,BM25,Semantic,Not Applicable,Q003,What is a class?,2,198,{7},54,0
+BM25,BM25,Semantic,Not Applicable,Q003,What is a class?,3,114,{7},29,0
+BM25,BM25,Semantic,Not Applicable,Q004,What is inheritance in Java?,1,160,{7},43,0
+BM25,BM25,Semantic,Not Applicable,Q004,What is inheritance in Java?,2,159,{7},"42,43",0
+BM25,BM25,Semantic,Not Applicable,Q004,What is inheritance in Java?,3,372,{7},92,0
+BM25,BM25,Semantic,Not Applicable,Q005,What is polymorphism?,1,31,{8},8,1
+BM25,BM25,Semantic,Not Applicable,Q005,What is polymorphism?,2,30,{8},"7,8",1
+BM25,BM25,Semantic,Not Applicable,Q005,What is polymorphism?,3,3,{8},2,0
+BM25,BM25,Semantic,Not Applicable,Q006,What is abstraction in Java?,1,181,{8},49,0
+BM25,BM25,Semantic,Not Applicable,Q006,What is abstraction in Java?,2,32,{8},8,1
+BM25,BM25,Semantic,Not Applicable,Q006,What is abstraction in Java?,3,173,{8},47,0
+BM25,BM25,Semantic,Not Applicable,Q007,What is encapsulation?,1,3,{8},2,0
+BM25,BM25,Semantic,Not Applicable,Q007,What is encapsulation?,2,32,{8},8,1
+BM25,BM25,Semantic,Not Applicable,Q007,What is encapsulation?,3,29,{8},7,0
+BM25,BM25,Semantic,Not Applicable,Q008,What are the benefits of inheritance?,1,33,"{8, 9}",8,1
+BM25,BM25,Semantic,Not Applicable,Q008,What are the benefits of inheritance?,2,3,"{8, 9}",2,0
+BM25,BM25,Semantic,Not Applicable,Q008,What are the benefits of inheritance?,3,198,"{8, 9}",54,0
+BM25,BM25,Semantic,Not Applicable,Q009,How did Java originate?,1,195,{10},"52,53",0
+BM25,BM25,Semantic,Not Applicable,Q009,How did Java originate?,2,93,{10},23,0
+BM25,BM25,Semantic,Not Applicable,Q009,How did Java originate?,3,11,{10},3,0
+BM25,BM25,Semantic,Not Applicable,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+BM25,BM25,Semantic,Not Applicable,Q010,What are the three types of Java comments?,2,48,"{11, 12, 13}",15,0
+BM25,BM25,Semantic,Not Applicable,Q010,What are the three types of Java comments?,3,40,"{11, 12, 13}",11,1
+BM25,BM25,Semantic,Not Applicable,Q011,What are the two categories of Java data types?,1,65,{14},18,0
+BM25,BM25,Semantic,Not Applicable,Q011,What are the two categories of Java data types?,2,48,{14},15,0
+BM25,BM25,Semantic,Not Applicable,Q011,What are the two categories of Java data types?,3,45,{14},"13,14",1
+BM25,BM25,Semantic,Not Applicable,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+BM25,BM25,Semantic,Not Applicable,Q012,What are the three types of variables in Java?,2,55,{15},16,0
+BM25,BM25,Semantic,Not Applicable,Q012,What are the three types of variables in Java?,3,60,{15},16,0
+BM25,BM25,Semantic,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,1,52,{16},"15,16",1
+BM25,BM25,Semantic,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,2,60,{16},16,1
+BM25,BM25,Semantic,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,3,136,{16},36,0
+BM25,BM25,Semantic,Not Applicable,Q014,What are the different types of operators in Java?,1,45,{17},"13,14",0
+BM25,BM25,Semantic,Not Applicable,Q014,What are the different types of operators in Java?,2,61,{17},17,1
+BM25,BM25,Semantic,Not Applicable,Q014,What are the different types of operators in Java?,3,62,{17},"17,18",1
+BM25,BM25,Semantic,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+BM25,BM25,Semantic,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+BM25,BM25,Semantic,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,3,136,{18},36,0
+BM25,BM25,Semantic,Not Applicable,Q016,What is an enum in Java?,1,68,{19},19,1
+BM25,BM25,Semantic,Not Applicable,Q016,What is an enum in Java?,2,66,{19},"18,19",1
+BM25,BM25,Semantic,Not Applicable,Q016,What is an enum in Java?,3,198,{19},54,0
+BM25,BM25,Semantic,Not Applicable,Q017,What is an array in Java?,1,86,"{21, 22}",21,1
+BM25,BM25,Semantic,Not Applicable,Q017,What is an array in Java?,2,90,"{21, 22}",22,1
+BM25,BM25,Semantic,Not Applicable,Q017,What is an array in Java?,3,91,"{21, 22}",22,1
+BM25,BM25,Semantic,Not Applicable,Q018,What is a constructor in Java?,1,102,{25},25,1
+BM25,BM25,Semantic,Not Applicable,Q018,What is a constructor in Java?,2,107,{25},27,0
+BM25,BM25,Semantic,Not Applicable,Q018,What is a constructor in Java?,3,139,{25},37,0
+BM25,BM25,Semantic,Not Applicable,Q019,What is the purpose of the static keyword in Java?,1,117,{30},30,1
+BM25,BM25,Semantic,Not Applicable,Q019,What is the purpose of the static keyword in Java?,2,198,{30},54,0
+BM25,BM25,Semantic,Not Applicable,Q019,What is the purpose of the static keyword in Java?,3,212,{30},58,0
+BM25,BM25,Semantic,Not Applicable,Q020,What is a custom exception in Java?,1,220,{60},60,1
+BM25,BM25,Semantic,Not Applicable,Q020,What is a custom exception in Java?,2,219,{60},60,1
+BM25,BM25,Semantic,Not Applicable,Q020,What is a custom exception in Java?,3,198,{60},54,0
+BM25,BM25,Semantic,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,1,474,{115},115,1
+BM25,BM25,Semantic,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,2,454,{115},111,0
+BM25,BM25,Semantic,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,3,114,{115},29,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q001,What is Object Oriented Programming?,1,24,{7},7,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q001,What is Object Oriented Programming?,2,23,{7},7,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q001,What is Object Oriented Programming?,3,10,{7},3,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q002,What is an object in Java?,1,135,{7},47,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q002,What is an object in Java?,2,136,{7},47,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q002,What is an object in Java?,3,130,{7},"45,46",0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q003,What is a class?,1,148,{7},51,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q003,What is a class?,2,46,{7},16,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q003,What is a class?,3,136,{7},47,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q004,What is inheritance in Java?,1,125,{7},43,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q004,What is inheritance in Java?,2,127,{7},"43,44",0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q004,What is inheritance in Java?,3,28,{7},8,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q005,What is polymorphism?,1,26,{8},8,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q005,What is polymorphism?,2,25,{8},"7,8",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q005,What is polymorphism?,3,5,{8},2,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q006,What is abstraction in Java?,1,27,{8},8,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q006,What is abstraction in Java?,2,142,{8},49,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q006,What is abstraction in Java?,3,26,{8},8,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q007,What is encapsulation?,1,27,{8},8,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q007,What is encapsulation?,2,12,{8},"3,4",0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q007,What is encapsulation?,3,2,{8},2,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q008,What are the benefits of inheritance?,1,28,"{8, 9}",8,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q008,What are the benefits of inheritance?,2,125,"{8, 9}",43,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q008,What are the benefits of inheritance?,3,13,"{8, 9}",4,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q009,How did Java originate?,1,10,{10},3,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q009,How did Java originate?,2,34,{10},"10,11",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q009,How did Java originate?,3,30,{10},"8,9,10",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q010,What are the three types of Java comments?,2,3,"{11, 12, 13}",2,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q010,What are the three types of Java comments?,3,41,"{11, 12, 13}","14,15",0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q011,What are the two categories of Java data types?,1,40,{14},14,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q011,What are the two categories of Java data types?,2,2,{14},2,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q011,What are the two categories of Java data types?,3,41,{14},"14,15",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q012,What are the three types of variables in Java?,1,41,{15},"14,15",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q012,What are the three types of variables in Java?,2,46,{15},16,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q012,What are the three types of variables in Java?,3,42,{15},15,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q013,What is the difference between scope and lifetime of a variable?,1,49,{16},16,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q013,What is the difference between scope and lifetime of a variable?,2,44,{16},"15,16",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q013,What is the difference between scope and lifetime of a variable?,3,48,{16},16,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q014,What are the different types of operators in Java?,1,50,{17},"16,17,18",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q014,What are the different types of operators in Java?,2,51,{17},"17,18",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q014,What are the different types of operators in Java?,3,52,{17},18,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q015,What is the difference between widening and narrowing type conversion?,1,53,{18},18,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q015,What is the difference between widening and narrowing type conversion?,2,54,{18},"18,19",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q015,What is the difference between widening and narrowing type conversion?,3,52,{18},18,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q016,What is an enum in Java?,1,55,{19},"18,19",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q016,What is an enum in Java?,2,56,{19},19,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q016,What is an enum in Java?,3,50,{19},"16,17,18",0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q017,What is an array in Java?,1,70,"{21, 22}","22,23",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q017,What is an array in Java?,2,71,"{21, 22}",23,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q017,What is an array in Java?,3,69,"{21, 22}",22,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q018,What is a constructor in Java?,1,107,{25},36,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q018,What is a constructor in Java?,2,75,{25},"24,25",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q018,What is a constructor in Java?,3,108,{25},"36,37",0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q019,What is the purpose of the static keyword in Java?,1,90,{30},30,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q019,What is the purpose of the static keyword in Java?,2,134,{30},47,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q019,What is the purpose of the static keyword in Java?,3,93,{30},31,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q020,What is a custom exception in Java?,1,172,{60},"59,60",1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q020,What is a custom exception in Java?,2,155,{60},54,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q020,What is a custom exception in Java?,3,173,{60},60,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,1,381,{115},115,1
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,2,348,{115},106,0
+Hybrid RRF,fixed_minilm,Fixed,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,3,9,{115},3,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q001,What is Object Oriented Programming?,1,24,{7},7,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q001,What is Object Oriented Programming?,2,23,{7},7,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q001,What is Object Oriented Programming?,3,2,{7},2,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q002,What is an object in Java?,1,136,{7},47,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q002,What is an object in Java?,2,135,{7},47,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q002,What is an object in Java?,3,107,{7},36,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q003,What is a class?,1,136,{7},47,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q003,What is a class?,2,148,{7},51,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q003,What is a class?,3,46,{7},16,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q004,What is inheritance in Java?,1,125,{7},43,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q004,What is inheritance in Java?,2,127,{7},"43,44",0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q004,What is inheritance in Java?,3,2,{7},2,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q005,What is polymorphism?,1,26,{8},8,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q005,What is polymorphism?,2,25,{8},"7,8",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q005,What is polymorphism?,3,2,{8},2,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q006,What is abstraction in Java?,1,27,{8},8,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q006,What is abstraction in Java?,2,142,{8},49,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q006,What is abstraction in Java?,3,26,{8},8,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q007,What is encapsulation?,1,27,{8},8,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q007,What is encapsulation?,2,2,{8},2,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q007,What is encapsulation?,3,12,{8},"3,4",0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q008,What are the benefits of inheritance?,1,28,"{8, 9}",8,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q008,What are the benefits of inheritance?,2,125,"{8, 9}",43,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q008,What are the benefits of inheritance?,3,2,"{8, 9}",2,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q009,How did Java originate?,1,9,{10},3,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q009,How did Java originate?,2,30,{10},"8,9,10",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q009,How did Java originate?,3,34,{10},"10,11",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q010,What are the three types of Java comments?,2,3,"{11, 12, 13}",2,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q010,What are the three types of Java comments?,3,34,"{11, 12, 13}","10,11",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q011,What are the two categories of Java data types?,1,40,{14},14,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q011,What are the two categories of Java data types?,2,2,{14},2,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q011,What are the two categories of Java data types?,3,41,{14},"14,15",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q012,What are the three types of variables in Java?,1,46,{15},16,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q012,What are the three types of variables in Java?,2,41,{15},"14,15",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q012,What are the three types of variables in Java?,3,42,{15},15,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q013,What is the difference between scope and lifetime of a variable?,1,49,{16},16,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q013,What is the difference between scope and lifetime of a variable?,2,44,{16},"15,16",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q013,What is the difference between scope and lifetime of a variable?,3,48,{16},16,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q014,What are the different types of operators in Java?,1,50,{17},"16,17,18",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q014,What are the different types of operators in Java?,2,51,{17},"17,18",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q014,What are the different types of operators in Java?,3,40,{17},14,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q015,What is the difference between widening and narrowing type conversion?,1,53,{18},18,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q015,What is the difference between widening and narrowing type conversion?,2,54,{18},"18,19",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q015,What is the difference between widening and narrowing type conversion?,3,52,{18},18,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q016,What is an enum in Java?,1,55,{19},"18,19",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q016,What is an enum in Java?,2,56,{19},19,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q016,What is an enum in Java?,3,54,{19},"18,19",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q017,What is an array in Java?,1,70,"{21, 22}","22,23",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q017,What is an array in Java?,2,66,"{21, 22}",21,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q017,What is an array in Java?,3,71,"{21, 22}",23,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q018,What is a constructor in Java?,1,107,{25},36,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q018,What is a constructor in Java?,2,75,{25},"24,25",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q018,What is a constructor in Java?,3,77,{25},"25,26",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q019,What is the purpose of the static keyword in Java?,1,90,{30},30,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q019,What is the purpose of the static keyword in Java?,2,134,{30},47,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q019,What is the purpose of the static keyword in Java?,3,135,{30},47,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q020,What is a custom exception in Java?,1,172,{60},"59,60",1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q020,What is a custom exception in Java?,2,155,{60},54,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q020,What is a custom exception in Java?,3,173,{60},60,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,1,381,{115},115,1
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,2,348,{115},106,0
+Hybrid RRF,fixed_mpnet,Fixed,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,3,9,{115},3,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q001,What is Object Oriented Programming?,1,24,{7},7,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q001,What is Object Oriented Programming?,2,23,{7},7,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q001,What is Object Oriented Programming?,3,2,{7},2,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q002,What is an object in Java?,1,135,{7},47,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q002,What is an object in Java?,2,136,{7},47,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q002,What is an object in Java?,3,125,{7},43,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q003,What is a class?,1,148,{7},51,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q003,What is a class?,2,27,{7},8,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q003,What is a class?,3,25,{7},"7,8",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q004,What is inheritance in Java?,1,125,{7},43,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q004,What is inheritance in Java?,2,124,{7},"42,43",0
+Hybrid RRF,fixed_bge,Fixed,bge,Q004,What is inheritance in Java?,3,127,{7},"43,44",0
+Hybrid RRF,fixed_bge,Fixed,bge,Q005,What is polymorphism?,1,26,{8},8,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q005,What is polymorphism?,2,25,{8},"7,8",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q005,What is polymorphism?,3,5,{8},2,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q006,What is abstraction in Java?,1,142,{8},49,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q006,What is abstraction in Java?,2,27,{8},8,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q006,What is abstraction in Java?,3,26,{8},8,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q007,What is encapsulation?,1,27,{8},8,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q007,What is encapsulation?,2,2,{8},2,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q007,What is encapsulation?,3,13,{8},4,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q008,What are the benefits of inheritance?,1,28,"{8, 9}",8,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q008,What are the benefits of inheritance?,2,13,"{8, 9}",4,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q008,What are the benefits of inheritance?,3,125,"{8, 9}",43,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q009,How did Java originate?,1,10,{10},3,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q009,How did Java originate?,2,153,{10},"52,53",0
+Hybrid RRF,fixed_bge,Fixed,bge,Q009,How did Java originate?,3,83,{10},"27,28",0
+Hybrid RRF,fixed_bge,Fixed,bge,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q010,What are the three types of Java comments?,2,3,"{11, 12, 13}",2,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q010,What are the three types of Java comments?,3,34,"{11, 12, 13}","10,11",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q011,What are the two categories of Java data types?,1,40,{14},14,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q011,What are the two categories of Java data types?,2,41,{14},"14,15",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q011,What are the two categories of Java data types?,3,2,{14},2,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q012,What are the three types of variables in Java?,1,41,{15},"14,15",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q012,What are the three types of variables in Java?,2,46,{15},16,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q012,What are the three types of variables in Java?,3,42,{15},15,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q013,What is the difference between scope and lifetime of a variable?,1,44,{16},"15,16",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q013,What is the difference between scope and lifetime of a variable?,2,49,{16},16,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q013,What is the difference between scope and lifetime of a variable?,3,48,{16},16,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q014,What are the different types of operators in Java?,1,50,{17},"16,17,18",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q014,What are the different types of operators in Java?,2,51,{17},"17,18",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q014,What are the different types of operators in Java?,3,52,{17},18,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q015,What is the difference between widening and narrowing type conversion?,1,53,{18},18,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q015,What is the difference between widening and narrowing type conversion?,2,54,{18},"18,19",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q015,What is the difference between widening and narrowing type conversion?,3,52,{18},18,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q016,What is an enum in Java?,1,55,{19},"18,19",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q016,What is an enum in Java?,2,56,{19},19,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q016,What is an enum in Java?,3,54,{19},"18,19",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q017,What is an array in Java?,1,70,"{21, 22}","22,23",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q017,What is an array in Java?,2,69,"{21, 22}",22,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q017,What is an array in Java?,3,71,"{21, 22}",23,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q018,What is a constructor in Java?,1,107,{25},36,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q018,What is a constructor in Java?,2,75,{25},"24,25",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q018,What is a constructor in Java?,3,108,{25},"36,37",0
+Hybrid RRF,fixed_bge,Fixed,bge,Q019,What is the purpose of the static keyword in Java?,1,90,{30},30,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q019,What is the purpose of the static keyword in Java?,2,134,{30},47,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q019,What is the purpose of the static keyword in Java?,3,133,{30},"46,47",0
+Hybrid RRF,fixed_bge,Fixed,bge,Q020,What is a custom exception in Java?,1,172,{60},"59,60",1
+Hybrid RRF,fixed_bge,Fixed,bge,Q020,What is a custom exception in Java?,2,173,{60},60,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q020,What is a custom exception in Java?,3,155,{60},54,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q021,What are the limitations of AWT and what features does Swing provide?,1,381,{115},115,1
+Hybrid RRF,fixed_bge,Fixed,bge,Q021,What are the limitations of AWT and what features does Swing provide?,2,348,{115},106,0
+Hybrid RRF,fixed_bge,Fixed,bge,Q021,What are the limitations of AWT and what features does Swing provide?,3,9,{115},3,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q001,What is Object Oriented Programming?,1,26,{7},7,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q001,What is Object Oriented Programming?,2,25,{7},7,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q001,What is Object Oriented Programming?,3,3,{7},2,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q002,What is an object in Java?,1,151,{7},"47,48",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q002,What is an object in Java?,2,150,{7},47,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q002,What is an object in Java?,3,27,{7},7,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q003,What is a class?,1,30,{7},8,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q003,What is a class?,2,28,{7},"7,8",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q003,What is a class?,3,346,{7},94,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q004,What is inheritance in Java?,1,140,{7},"43,44",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q004,What is inheritance in Java?,2,141,{7},44,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q004,What is inheritance in Java?,3,138,{7},"42,43",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q005,What is polymorphism?,1,28,{8},"7,8",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q005,What is polymorphism?,2,27,{8},7,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q005,What is polymorphism?,3,29,{8},8,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q006,What is abstraction in Java?,1,29,{8},8,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q006,What is abstraction in Java?,2,158,{8},49,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q006,What is abstraction in Java?,3,30,{8},8,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q007,What is encapsulation?,1,30,{8},8,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q007,What is encapsulation?,2,27,{8},7,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q007,What is encapsulation?,3,29,{8},8,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q008,What are the benefits of inheritance?,2,30,"{8, 9}",8,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q008,What are the benefits of inheritance?,3,139,"{8, 9}",43,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q009,How did Java originate?,1,11,{10},3,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q009,How did Java originate?,2,92,{10},28,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q009,How did Java originate?,3,36,{10},"10,11",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q010,What are the three types of Java comments?,2,44,"{11, 12, 13}","14,15",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q010,What are the three types of Java comments?,3,55,"{11, 12, 13}","17,18",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q011,What are the two categories of Java data types?,1,44,{14},"14,15",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q011,What are the two categories of Java data types?,2,3,{14},2,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q011,What are the two categories of Java data types?,3,2,{14},2,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q012,What are the three types of variables in Java?,2,53,{15},"16,17",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q012,What are the three types of variables in Java?,3,55,{15},"17,18",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q013,What is the difference between scope and lifetime of a variable?,1,48,{16},16,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},16,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q013,What is the difference between scope and lifetime of a variable?,3,50,{16},16,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q014,What are the different types of operators in Java?,2,55,{17},"17,18",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q014,What are the different types of operators in Java?,3,53,{17},"16,17",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q015,What is the difference between widening and narrowing type conversion?,1,57,{18},18,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q015,What is the difference between widening and narrowing type conversion?,2,58,{18},"18,19",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q015,What is the difference between widening and narrowing type conversion?,3,56,{18},18,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q016,What is an enum in Java?,1,59,{19},19,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q016,What is an enum in Java?,3,129,{19},40,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q017,What is an array in Java?,1,129,"{21, 22}",40,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q017,What is an array in Java?,2,72,"{21, 22}",21,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q017,What is an array in Java?,3,70,"{21, 22}",21,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q018,What is a constructor in Java?,1,83,{25},25,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q018,What is a constructor in Java?,2,118,{25},36,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q018,What is a constructor in Java?,3,84,{25},25,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q019,What is the purpose of the static keyword in Java?,2,103,{30},31,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q019,What is the purpose of the static keyword in Java?,3,149,{30},47,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q020,What is a custom exception in Java?,1,190,{60},60,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q020,What is a custom exception in Java?,2,172,{60},54,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q020,What is a custom exception in Java?,3,185,{60},"58,59",0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,1,434,{115},115,1
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,2,415,{115},111,0
+Hybrid RRF,recursive_minilm,Recursive,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,3,395,{115},106,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q001,What is Object Oriented Programming?,1,26,{7},7,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q001,What is Object Oriented Programming?,2,25,{7},7,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q001,What is Object Oriented Programming?,3,3,{7},2,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q002,What is an object in Java?,1,151,{7},"47,48",0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q002,What is an object in Java?,2,150,{7},47,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q002,What is an object in Java?,3,118,{7},36,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q003,What is a class?,1,150,{7},47,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q003,What is a class?,2,30,{7},8,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q003,What is a class?,3,28,{7},"7,8",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q004,What is inheritance in Java?,1,140,{7},"43,44",0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q004,What is inheritance in Java?,2,141,{7},44,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q004,What is inheritance in Java?,3,139,{7},43,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q005,What is polymorphism?,1,28,{8},"7,8",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q005,What is polymorphism?,2,27,{8},7,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q005,What is polymorphism?,3,5,{8},2,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q006,What is abstraction in Java?,1,29,{8},8,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q006,What is abstraction in Java?,2,30,{8},8,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q006,What is abstraction in Java?,3,158,{8},49,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q007,What is encapsulation?,1,30,{8},8,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q007,What is encapsulation?,2,27,{8},7,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q007,What is encapsulation?,3,29,{8},8,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q008,What are the benefits of inheritance?,2,30,"{8, 9}",8,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q008,What are the benefits of inheritance?,3,139,"{8, 9}",43,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q009,How did Java originate?,1,11,{10},3,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q009,How did Java originate?,2,36,{10},"10,11",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q009,How did Java originate?,3,135,{10},"41,42",0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q010,What are the three types of Java comments?,2,44,"{11, 12, 13}","14,15",0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q010,What are the three types of Java comments?,3,49,"{11, 12, 13}",16,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q011,What are the two categories of Java data types?,1,44,{14},"14,15",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q011,What are the two categories of Java data types?,2,3,{14},2,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q011,What are the two categories of Java data types?,3,57,{14},18,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q012,What are the three types of variables in Java?,2,49,{15},16,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q012,What are the three types of variables in Java?,3,53,{15},"16,17",0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q013,What is the difference between scope and lifetime of a variable?,1,48,{16},16,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},16,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q013,What is the difference between scope and lifetime of a variable?,3,50,{16},16,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q014,What are the different types of operators in Java?,2,55,{17},"17,18",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q014,What are the different types of operators in Java?,3,53,{17},"16,17",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q015,What is the difference between widening and narrowing type conversion?,1,57,{18},18,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q015,What is the difference between widening and narrowing type conversion?,2,58,{18},"18,19",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q015,What is the difference between widening and narrowing type conversion?,3,56,{18},18,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q016,What is an enum in Java?,1,59,{19},19,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q016,What is an enum in Java?,3,118,{19},36,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q017,What is an array in Java?,1,72,"{21, 22}",21,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q017,What is an array in Java?,2,129,"{21, 22}",40,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q017,What is an array in Java?,3,70,"{21, 22}",21,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q018,What is a constructor in Java?,1,83,{25},25,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q018,What is a constructor in Java?,2,118,{25},36,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q018,What is a constructor in Java?,3,84,{25},25,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q019,What is the purpose of the static keyword in Java?,2,103,{30},31,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q019,What is the purpose of the static keyword in Java?,3,149,{30},47,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q020,What is a custom exception in Java?,1,190,{60},60,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q020,What is a custom exception in Java?,2,172,{60},54,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q020,What is a custom exception in Java?,3,185,{60},"58,59",0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,1,434,{115},115,1
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,2,398,{115},107,0
+Hybrid RRF,recursive_mpnet,Recursive,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,3,395,{115},106,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q001,What is Object Oriented Programming?,1,26,{7},7,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q001,What is Object Oriented Programming?,2,25,{7},7,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q001,What is Object Oriented Programming?,3,151,{7},"47,48",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q002,What is an object in Java?,1,151,{7},"47,48",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q002,What is an object in Java?,2,129,{7},40,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q002,What is an object in Java?,3,150,{7},47,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q003,What is a class?,1,150,{7},47,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q003,What is a class?,2,30,{7},8,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q003,What is a class?,3,27,{7},7,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q004,What is inheritance in Java?,1,138,{7},"42,43",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q004,What is inheritance in Java?,2,139,{7},43,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q004,What is inheritance in Java?,3,141,{7},44,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q005,What is polymorphism?,1,28,{8},"7,8",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q005,What is polymorphism?,2,27,{8},7,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q005,What is polymorphism?,3,5,{8},2,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q006,What is abstraction in Java?,1,29,{8},8,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q006,What is abstraction in Java?,2,158,{8},49,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q006,What is abstraction in Java?,3,30,{8},8,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q007,What is encapsulation?,1,30,{8},8,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q007,What is encapsulation?,2,27,{8},7,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q007,What is encapsulation?,3,29,{8},8,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q008,What are the benefits of inheritance?,2,15,"{8, 9}",4,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q008,What are the benefits of inheritance?,3,138,"{8, 9}","42,43",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q009,How did Java originate?,1,11,{10},3,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q009,How did Java originate?,2,196,{10},"61,62",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q009,How did Java originate?,3,92,{10},28,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q010,What are the three types of Java comments?,2,55,"{11, 12, 13}","17,18",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q010,What are the three types of Java comments?,3,44,"{11, 12, 13}","14,15",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q011,What are the two categories of Java data types?,1,44,{14},"14,15",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q011,What are the two categories of Java data types?,2,42,{14},"13,14",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q011,What are the two categories of Java data types?,3,107,{14},"32,33",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q012,What are the three types of variables in Java?,2,49,{15},16,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q012,What are the three types of variables in Java?,3,53,{15},"16,17",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q013,What is the difference between scope and lifetime of a variable?,1,48,{16},16,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},16,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q013,What is the difference between scope and lifetime of a variable?,3,50,{16},16,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q014,What are the different types of operators in Java?,2,55,{17},"17,18",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q014,What are the different types of operators in Java?,3,53,{17},"16,17",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q015,What is the difference between widening and narrowing type conversion?,1,57,{18},18,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q015,What is the difference between widening and narrowing type conversion?,2,58,{18},"18,19",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q015,What is the difference between widening and narrowing type conversion?,3,56,{18},18,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q016,What is an enum in Java?,1,59,{19},19,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q016,What is an enum in Java?,3,129,{19},40,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q017,What is an array in Java?,1,129,"{21, 22}",40,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q017,What is an array in Java?,2,70,"{21, 22}",21,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q017,What is an array in Java?,3,72,"{21, 22}",21,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q018,What is a constructor in Java?,1,83,{25},25,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q018,What is a constructor in Java?,2,118,{25},36,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q018,What is a constructor in Java?,3,87,{25},26,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q019,What is the purpose of the static keyword in Java?,2,185,{30},"58,59",0
+Hybrid RRF,recursive_bge,Recursive,bge,Q019,What is the purpose of the static keyword in Java?,3,103,{30},31,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q020,What is a custom exception in Java?,1,190,{60},60,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q020,What is a custom exception in Java?,2,189,{60},"59,60",1
+Hybrid RRF,recursive_bge,Recursive,bge,Q020,What is a custom exception in Java?,3,191,{60},60,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q021,What are the limitations of AWT and what features does Swing provide?,1,434,{115},115,1
+Hybrid RRF,recursive_bge,Recursive,bge,Q021,What are the limitations of AWT and what features does Swing provide?,2,395,{115},106,0
+Hybrid RRF,recursive_bge,Recursive,bge,Q021,What are the limitations of AWT and what features does Swing provide?,3,10,{115},3,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q001,What is Object Oriented Programming?,2,3,{7},2,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q001,What is Object Oriented Programming?,3,14,{7},3,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q002,What is an object in Java?,1,171,{7},47,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q002,What is an object in Java?,2,173,{7},47,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q002,What is an object in Java?,3,137,{7},36,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q003,What is a class?,1,171,{7},47,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q003,What is a class?,2,180,{7},49,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q003,What is a class?,3,30,{7},"7,8",1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q004,What is inheritance in Java?,1,160,{7},43,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q004,What is inheritance in Java?,2,162,{7},"43,44",0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q004,What is inheritance in Java?,3,159,{7},"42,43",0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q005,What is polymorphism?,1,31,{8},8,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q005,What is polymorphism?,2,30,{8},"7,8",1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q005,What is polymorphism?,3,29,{8},7,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q006,What is abstraction in Java?,1,32,{8},8,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q006,What is abstraction in Java?,2,181,{8},49,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q006,What is abstraction in Java?,3,29,{8},7,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q007,What is encapsulation?,1,32,{8},8,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q007,What is encapsulation?,2,29,{8},7,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q007,What is encapsulation?,3,33,{8},8,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q008,What are the benefits of inheritance?,1,33,"{8, 9}",8,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q008,What are the benefits of inheritance?,2,160,"{8, 9}",43,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q008,What are the benefits of inheritance?,3,3,"{8, 9}",2,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q009,How did Java originate?,1,38,{10},10,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q009,How did Java originate?,2,144,{10},"38,39",0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q009,How did Java originate?,3,156,{10},"41,42",0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q010,What are the three types of Java comments?,2,40,"{11, 12, 13}",11,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q010,What are the three types of Java comments?,3,48,"{11, 12, 13}",15,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q011,What are the two categories of Java data types?,1,45,{14},"13,14",1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q011,What are the two categories of Java data types?,2,48,{14},15,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q011,What are the two categories of Java data types?,3,65,{14},18,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q012,What are the three types of variables in Java?,2,47,{15},15,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q012,What are the three types of variables in Java?,3,62,{15},"17,18",0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q013,What is the difference between scope and lifetime of a variable?,1,60,{16},16,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},"15,16",1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q013,What is the difference between scope and lifetime of a variable?,3,59,{16},16,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q014,What are the different types of operators in Java?,1,61,{17},17,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q014,What are the different types of operators in Java?,2,45,{17},"13,14",0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q014,What are the different types of operators in Java?,3,62,{17},"17,18",1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q015,What is the difference between widening and narrowing type conversion?,3,192,{18},52,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q016,What is an enum in Java?,1,68,{19},19,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q016,What is an enum in Java?,2,66,{19},"18,19",1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q016,What is an enum in Java?,3,110,{19},28,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q017,What is an array in Java?,1,85,"{21, 22}",21,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q017,What is an array in Java?,2,91,"{21, 22}",22,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q017,What is an array in Java?,3,90,"{21, 22}",22,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q018,What is a constructor in Java?,1,107,{25},27,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q018,What is a constructor in Java?,2,137,{25},36,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q018,What is a constructor in Java?,3,139,{25},37,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q019,What is the purpose of the static keyword in Java?,1,117,{30},30,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q019,What is the purpose of the static keyword in Java?,2,51,{30},15,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q019,What is the purpose of the static keyword in Java?,3,169,{30},"46,47",0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q020,What is a custom exception in Java?,1,220,{60},60,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q020,What is a custom exception in Java?,2,219,{60},60,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q020,What is a custom exception in Java?,3,198,{60},54,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,1,474,{115},115,1
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,2,334,{115},86,0
+Hybrid RRF,semantic_minilm,Semantic,minilm,Q021,What are the limitations of AWT and what features does Swing provide?,3,433,{115},106,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q001,What is Object Oriented Programming?,2,3,{7},2,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q001,What is Object Oriented Programming?,3,14,{7},3,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q002,What is an object in Java?,1,173,{7},47,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q002,What is an object in Java?,2,171,{7},47,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q002,What is an object in Java?,3,172,{7},47,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q003,What is a class?,1,171,{7},47,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q003,What is a class?,2,178,{7},"48,49",0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q003,What is a class?,3,192,{7},52,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q004,What is inheritance in Java?,1,160,{7},43,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q004,What is inheritance in Java?,2,162,{7},"43,44",0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q004,What is inheritance in Java?,3,173,{7},47,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q005,What is polymorphism?,1,31,{8},8,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q005,What is polymorphism?,2,30,{8},"7,8",1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q005,What is polymorphism?,3,6,{8},2,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q006,What is abstraction in Java?,1,32,{8},8,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q006,What is abstraction in Java?,2,181,{8},49,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q006,What is abstraction in Java?,3,17,{8},4,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q007,What is encapsulation?,1,32,{8},8,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q007,What is encapsulation?,2,29,{8},7,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q007,What is encapsulation?,3,33,{8},8,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q008,What are the benefits of inheritance?,1,33,"{8, 9}",8,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q008,What are the benefits of inheritance?,2,160,"{8, 9}",43,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q008,What are the benefits of inheritance?,3,3,"{8, 9}",2,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q009,How did Java originate?,1,38,{10},10,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q009,How did Java originate?,2,277,{10},71,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q009,How did Java originate?,3,413,{10},102,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q010,What are the three types of Java comments?,2,40,"{11, 12, 13}",11,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q010,What are the three types of Java comments?,3,48,"{11, 12, 13}",15,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q011,What are the two categories of Java data types?,1,65,{14},18,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q011,What are the two categories of Java data types?,2,48,{14},15,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q011,What are the two categories of Java data types?,3,45,{14},"13,14",1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q012,What are the three types of variables in Java?,2,55,{15},16,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q012,What are the three types of variables in Java?,3,47,{15},15,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q013,What is the difference between scope and lifetime of a variable?,1,60,{16},16,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},"15,16",1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q013,What is the difference between scope and lifetime of a variable?,3,59,{16},16,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q014,What are the different types of operators in Java?,1,61,{17},17,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q014,What are the different types of operators in Java?,2,45,{17},"13,14",0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q014,What are the different types of operators in Java?,3,62,{17},"17,18",1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q015,What is the difference between widening and narrowing type conversion?,3,46,{18},"14,15",0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q016,What is an enum in Java?,1,68,{19},19,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q016,What is an enum in Java?,2,66,{19},"18,19",1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q016,What is an enum in Java?,3,47,{19},15,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q017,What is an array in Java?,1,85,"{21, 22}",21,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q017,What is an array in Java?,2,91,"{21, 22}",22,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q017,What is an array in Java?,3,86,"{21, 22}",21,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q018,What is a constructor in Java?,1,102,{25},25,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q018,What is a constructor in Java?,2,136,{25},36,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q018,What is a constructor in Java?,3,139,{25},37,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q019,What is the purpose of the static keyword in Java?,1,117,{30},30,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q019,What is the purpose of the static keyword in Java?,2,51,{30},15,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q019,What is the purpose of the static keyword in Java?,3,125,{30},32,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q020,What is a custom exception in Java?,1,220,{60},60,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q020,What is a custom exception in Java?,2,198,{60},54,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q020,What is a custom exception in Java?,3,219,{60},60,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,1,474,{115},115,1
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,2,432,{115},106,0
+Hybrid RRF,semantic_mpnet,Semantic,mpnet,Q021,What are the limitations of AWT and what features does Swing provide?,3,439,{115},107,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q001,What is Object Oriented Programming?,2,27,{7},"6,7",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q001,What is Object Oriented Programming?,3,3,{7},2,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q002,What is an object in Java?,1,173,{7},47,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q002,What is an object in Java?,2,171,{7},47,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q002,What is an object in Java?,3,172,{7},47,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q003,What is a class?,1,171,{7},47,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q003,What is a class?,2,178,{7},"48,49",0
+Hybrid RRF,semantic_bge,Semantic,bge,Q003,What is a class?,3,173,{7},47,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q004,What is inheritance in Java?,1,159,{7},"42,43",0
+Hybrid RRF,semantic_bge,Semantic,bge,Q004,What is inheritance in Java?,2,160,{7},43,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q004,What is inheritance in Java?,3,173,{7},47,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q005,What is polymorphism?,1,30,{8},"7,8",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q005,What is polymorphism?,2,31,{8},8,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q005,What is polymorphism?,3,6,{8},2,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q006,What is abstraction in Java?,1,32,{8},8,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q006,What is abstraction in Java?,2,181,{8},49,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q006,What is abstraction in Java?,3,17,{8},4,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q007,What is encapsulation?,1,32,{8},8,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q007,What is encapsulation?,2,3,{8},2,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q007,What is encapsulation?,3,29,{8},7,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q008,What are the benefits of inheritance?,1,33,"{8, 9}",8,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q008,What are the benefits of inheritance?,2,17,"{8, 9}",4,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q008,What are the benefits of inheritance?,3,3,"{8, 9}",2,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q009,How did Java originate?,1,38,{10},10,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q009,How did Java originate?,2,144,{10},"38,39",0
+Hybrid RRF,semantic_bge,Semantic,bge,Q009,How did Java originate?,3,35,{10},"9,10",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q010,What are the three types of Java comments?,2,40,"{11, 12, 13}",11,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q010,What are the three types of Java comments?,3,48,"{11, 12, 13}",15,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q011,What are the two categories of Java data types?,1,45,{14},"13,14",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q011,What are the two categories of Java data types?,2,48,{14},15,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q011,What are the two categories of Java data types?,3,319,{14},82,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q012,What are the three types of variables in Java?,2,55,{15},16,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q012,What are the three types of variables in Java?,3,47,{15},15,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q013,What is the difference between scope and lifetime of a variable?,1,60,{16},16,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},"15,16",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q013,What is the difference between scope and lifetime of a variable?,3,59,{16},16,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q014,What are the different types of operators in Java?,1,61,{17},17,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q014,What are the different types of operators in Java?,2,62,{17},"17,18",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q014,What are the different types of operators in Java?,3,45,{17},"13,14",0
+Hybrid RRF,semantic_bge,Semantic,bge,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q015,What is the difference between widening and narrowing type conversion?,3,4,{18},2,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q016,What is an enum in Java?,1,68,{19},19,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q016,What is an enum in Java?,2,66,{19},"18,19",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q016,What is an enum in Java?,3,148,{19},40,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q017,What is an array in Java?,1,90,"{21, 22}",22,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q017,What is an array in Java?,2,85,"{21, 22}",21,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q017,What is an array in Java?,3,91,"{21, 22}",22,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q018,What is a constructor in Java?,1,137,{25},36,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q018,What is a constructor in Java?,2,139,{25},37,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q018,What is a constructor in Java?,3,102,{25},25,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q019,What is the purpose of the static keyword in Java?,1,117,{30},30,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q019,What is the purpose of the static keyword in Java?,2,169,{30},"46,47",0
+Hybrid RRF,semantic_bge,Semantic,bge,Q019,What is the purpose of the static keyword in Java?,3,212,{30},58,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q020,What is a custom exception in Java?,1,220,{60},60,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q020,What is a custom exception in Java?,2,219,{60},60,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q020,What is a custom exception in Java?,3,218,{60},"59,60",1
+Hybrid RRF,semantic_bge,Semantic,bge,Q021,What are the limitations of AWT and what features does Swing provide?,1,474,{115},115,1
+Hybrid RRF,semantic_bge,Semantic,bge,Q021,What are the limitations of AWT and what features does Swing provide?,2,432,{115},106,0
+Hybrid RRF,semantic_bge,Semantic,bge,Q021,What are the limitations of AWT and what features does Swing provide?,3,433,{115},106,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q001,What is Object Oriented Programming?,1,24,{7},7,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q001,What is Object Oriented Programming?,2,23,{7},7,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q001,What is Object Oriented Programming?,3,10,{7},3,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q002,What is an object in Java?,1,135,{7},47,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q002,What is an object in Java?,2,25,{7},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q002,What is an object in Java?,3,225,{7},"73,74",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q003,What is a class?,1,25,{7},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q003,What is a class?,2,148,{7},51,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q003,What is a class?,3,135,{7},47,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q004,What is inheritance in Java?,1,125,{7},43,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q004,What is inheritance in Java?,2,28,{7},8,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q004,What is inheritance in Java?,3,25,{7},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q005,What is polymorphism?,1,26,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q005,What is polymorphism?,2,5,{8},2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q005,What is polymorphism?,3,25,{8},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q006,What is abstraction in Java?,1,27,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q006,What is abstraction in Java?,2,142,{8},49,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q006,What is abstraction in Java?,3,26,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q007,What is encapsulation?,1,27,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q007,What is encapsulation?,2,28,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q007,What is encapsulation?,3,2,{8},2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q008,What are the benefits of inheritance?,1,28,"{8, 9}",8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q008,What are the benefits of inheritance?,2,29,"{8, 9}","8,9",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q008,What are the benefits of inheritance?,3,13,"{8, 9}",4,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q009,How did Java originate?,1,32,{10},10,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q009,How did Java originate?,2,31,{10},10,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q009,How did Java originate?,3,30,{10},"8,9,10",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q010,What are the three types of Java comments?,1,35,"{11, 12, 13}",11,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q010,What are the three types of Java comments?,2,36,"{11, 12, 13}","11,12",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q010,What are the three types of Java comments?,3,3,"{11, 12, 13}",2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q011,What are the two categories of Java data types?,1,40,{14},14,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q011,What are the two categories of Java data types?,2,41,{14},"14,15",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q011,What are the two categories of Java data types?,3,53,{14},18,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q012,What are the three types of variables in Java?,1,41,{15},"14,15",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q012,What are the three types of variables in Java?,2,42,{15},15,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q012,What are the three types of variables in Java?,3,52,{15},18,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,1,44,{16},"15,16",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,2,49,{16},16,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,3,48,{16},16,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q014,What are the different types of operators in Java?,1,50,{17},"16,17,18",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q014,What are the different types of operators in Java?,2,51,{17},"17,18",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q014,What are the different types of operators in Java?,3,52,{17},18,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,1,53,{18},18,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,2,54,{18},"18,19",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,3,52,{18},18,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q016,What is an enum in Java?,1,55,{19},"18,19",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q016,What is an enum in Java?,2,56,{19},19,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q016,What is an enum in Java?,3,54,{19},"18,19",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q017,What is an array in Java?,1,64,"{21, 22}",21,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q017,What is an array in Java?,2,67,"{21, 22}","21,22",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q017,What is an array in Java?,3,65,"{21, 22}",21,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q018,What is a constructor in Java?,1,75,{25},"24,25",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q018,What is a constructor in Java?,2,107,{25},36,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q018,What is a constructor in Java?,3,76,{25},25,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q019,What is the purpose of the static keyword in Java?,1,90,{30},30,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q019,What is the purpose of the static keyword in Java?,2,89,{30},"29,30",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q019,What is the purpose of the static keyword in Java?,3,134,{30},47,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q020,What is a custom exception in Java?,1,173,{60},60,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q020,What is a custom exception in Java?,2,172,{60},"59,60",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q020,What is a custom exception in Java?,3,167,{60},58,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,1,381,{115},115,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,2,379,{115},"114,115",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Fixed,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,3,9,{115},3,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q001,What is Object Oriented Programming?,1,26,{7},7,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q001,What is Object Oriented Programming?,2,25,{7},7,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q001,What is Object Oriented Programming?,3,12,{7},3,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q002,What is an object in Java?,1,149,{7},47,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q002,What is an object in Java?,2,151,{7},"47,48",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q002,What is an object in Java?,3,131,{7},"40,41",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q003,What is a class?,1,28,{7},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q003,What is a class?,2,27,{7},7,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q003,What is a class?,3,147,{7},"46,47",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q004,What is inheritance in Java?,1,138,{7},"42,43",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q004,What is inheritance in Java?,2,139,{7},43,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q004,What is inheritance in Java?,3,28,{7},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q005,What is polymorphism?,1,28,{8},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q005,What is polymorphism?,2,5,{8},2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q005,What is polymorphism?,3,27,{8},7,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q006,What is abstraction in Java?,1,29,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q006,What is abstraction in Java?,2,158,{8},49,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q006,What is abstraction in Java?,3,30,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q007,What is encapsulation?,1,30,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q007,What is encapsulation?,2,27,{8},7,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q007,What is encapsulation?,3,29,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q008,What are the benefits of inheritance?,1,31,"{8, 9}",8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q008,What are the benefits of inheritance?,2,32,"{8, 9}","8,9",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q008,What are the benefits of inheritance?,3,30,"{8, 9}",8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q009,How did Java originate?,1,34,{10},10,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q009,How did Java originate?,2,33,{10},"9,10",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q009,How did Java originate?,3,35,{10},10,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q010,What are the three types of Java comments?,1,38,"{11, 12, 13}",11,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q010,What are the three types of Java comments?,2,44,"{11, 12, 13}","14,15",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q010,What are the three types of Java comments?,3,3,"{11, 12, 13}",2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q011,What are the two categories of Java data types?,1,44,{14},"14,15",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q011,What are the two categories of Java data types?,2,84,{14},25,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q011,What are the two categories of Java data types?,3,4,{14},2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q012,What are the three types of variables in Java?,1,44,{15},"14,15",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q012,What are the three types of variables in Java?,2,53,{15},"16,17",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q012,What are the three types of variables in Java?,3,46,{15},15,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,1,48,{16},16,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},16,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,3,50,{16},16,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q014,What are the different types of operators in Java?,1,54,{17},"17,18",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q014,What are the different types of operators in Java?,2,55,{17},"17,18",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q014,What are the different types of operators in Java?,3,53,{17},"16,17",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,1,57,{18},18,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,2,58,{18},"18,19",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,3,56,{18},18,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q016,What is an enum in Java?,1,59,{19},19,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q016,What is an enum in Java?,2,58,{19},"18,19",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q016,What is an enum in Java?,3,30,{19},8,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q017,What is an array in Java?,1,70,"{21, 22}",21,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q017,What is an array in Java?,2,72,"{21, 22}",21,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q017,What is an array in Java?,3,389,"{21, 22}",105,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q018,What is a constructor in Java?,1,83,{25},25,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q018,What is a constructor in Java?,2,118,{25},36,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q018,What is a constructor in Java?,3,84,{25},25,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q019,What is the purpose of the static keyword in Java?,1,99,{30},30,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q019,What is the purpose of the static keyword in Java?,2,103,{30},31,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q019,What is the purpose of the static keyword in Java?,3,100,{30},30,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q020,What is a custom exception in Java?,1,190,{60},60,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q020,What is a custom exception in Java?,2,191,{60},60,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q020,What is a custom exception in Java?,3,185,{60},"58,59",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,1,434,{115},115,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,2,396,{115},"106,107",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Recursive,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,3,415,{115},111,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q001,What is Object Oriented Programming?,1,28,{7},7,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q001,What is Object Oriented Programming?,2,27,{7},"6,7",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q001,What is Object Oriented Programming?,3,14,{7},3,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q002,What is an object in Java?,1,171,{7},47,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q002,What is an object in Java?,2,173,{7},47,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q002,What is an object in Java?,3,151,{7},"40,41",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q003,What is a class?,1,30,{7},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q003,What is a class?,2,171,{7},47,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q003,What is a class?,3,190,{7},51,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q004,What is inheritance in Java?,1,160,{7},43,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q004,What is inheritance in Java?,2,159,{7},"42,43",0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q004,What is inheritance in Java?,3,30,{7},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q005,What is polymorphism?,1,30,{8},"7,8",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q005,What is polymorphism?,2,6,{8},2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q005,What is polymorphism?,3,29,{8},7,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q006,What is abstraction in Java?,1,32,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q006,What is abstraction in Java?,2,181,{8},49,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q006,What is abstraction in Java?,3,190,{8},51,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q007,What is encapsulation?,1,32,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q007,What is encapsulation?,2,33,{8},8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q007,What is encapsulation?,3,29,{8},7,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q008,What are the benefits of inheritance?,1,33,"{8, 9}",8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q008,What are the benefits of inheritance?,2,34,"{8, 9}",8,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q008,What are the benefits of inheritance?,3,3,"{8, 9}",2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q009,How did Java originate?,1,36,{10},10,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q009,How did Java originate?,2,35,{10},"9,10",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q009,How did Java originate?,3,110,{10},28,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q010,What are the three types of Java comments?,1,41,"{11, 12, 13}",11,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q010,What are the three types of Java comments?,2,40,"{11, 12, 13}",11,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q010,What are the three types of Java comments?,3,4,"{11, 12, 13}",2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q011,What are the two categories of Java data types?,1,46,{14},"14,15",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q011,What are the two categories of Java data types?,2,48,{14},15,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q011,What are the two categories of Java data types?,3,65,{14},18,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q012,What are the three types of variables in Java?,1,48,{15},15,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q012,What are the three types of variables in Java?,2,55,{15},16,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q012,What are the three types of variables in Java?,3,51,{15},15,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,1,60,{16},16,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,2,52,{16},"15,16",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q013,What is the difference between scope and lifetime of a variable?,3,59,{16},16,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q014,What are the different types of operators in Java?,1,61,{17},17,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q014,What are the different types of operators in Java?,2,62,{17},"17,18",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q014,What are the different types of operators in Java?,3,4,{17},2,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,1,65,{18},18,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,2,66,{18},"18,19",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q015,What is the difference between widening and narrowing type conversion?,3,101,{18},25,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q016,What is an enum in Java?,1,66,{19},"18,19",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q016,What is an enum in Java?,2,68,{19},19,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q016,What is an enum in Java?,3,32,{19},8,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q017,What is an array in Java?,1,85,"{21, 22}",21,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q017,What is an array in Java?,2,87,"{21, 22}","21,22",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q017,What is an array in Java?,3,92,"{21, 22}","22,23",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q018,What is a constructor in Java?,1,100,{25},25,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q018,What is a constructor in Java?,2,105,{25},26,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q018,What is a constructor in Java?,3,137,{25},36,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q019,What is the purpose of the static keyword in Java?,1,117,{30},30,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q019,What is the purpose of the static keyword in Java?,2,116,{30},"29,30",1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q019,What is the purpose of the static keyword in Java?,3,212,{30},58,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q020,What is a custom exception in Java?,1,220,{60},60,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q020,What is a custom exception in Java?,2,219,{60},60,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q020,What is a custom exception in Java?,3,198,{60},54,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,1,474,{115},115,1
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,2,334,{115},86,0
+Cross-Encoder,cross-encoder/ms-marco-MiniLM-L-6-v2,Semantic,Not Applicable,Q021,What are the limitations of AWT and what features does Swing provide?,3,11,{115},3,0

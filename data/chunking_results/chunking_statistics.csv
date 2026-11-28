@@ -1,0 +1,4 @@
+Strategy,Total Chunks,Average Chunk Length,Minimum Chunk Length,Maximum Chunk Length,Chunking Time (s),Chunk_Size,Chunk_Overlap,Similarity_Threshold,Max_Chunk_Size,Embedding_Generation_Time
+Fixed-size,382,499.7,384,500,0.0078,500.0,100.0,,,
+Recursive Character,436,384.22,5,499,0.0237,500.0,100.0,,,
+Semantic (Hybrid),475,320.5,2,500,0.0081,,,0.1503,500.0,5.6574
